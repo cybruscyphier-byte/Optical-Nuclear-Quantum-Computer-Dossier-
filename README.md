@@ -1,12 +1,12 @@
 # Optical-Nuclear-Quantum-Computer-Dossier-
 An optical nuclear quantum computer uses laser-controlled nuclear states as qubits. In a thorium-229 design, vacuum-ultraviolet light manipulates the qubits, while trapped-ion motion can link them for quantum gates. Precise control, readout and error correction are key to making the architecture practical.
 
-
 # 229Th3+ simulation starter
 
-Runnable Python/QuTiP models for a selected nuclear qubit, the 10 nuclear
+Runnable Python/NumPy/SciPy models for a selected nuclear qubit, the 10 nuclear
 magnetic sublevels, VUV pulse dynamics, a two-ion motional-force diagnostic,
 fluorescence-readout statistics, and Monte Carlo gate-error estimates.
+Optional QuTiP versions of the nuclear and motional solvers are also included.
 
 ## Status and scope
 
@@ -49,7 +49,7 @@ hyperfine coupling model are needed to predict absolute transition strengths.
 
 ## Install and run
 
-From this directory:
+From this directory (the default backend does not require QuTiP):
 
 ```powershell
 py -m venv .venv
@@ -60,16 +60,18 @@ th229-sim --output results
 ```
 
 The command writes JSON summaries and CSV trajectories to the output folder.
-No data are uploaded. For optional plots, install `.[plot]`.
+No data are uploaded. To install the optional QuTiP solvers, use
+`python -m pip install -e ".[qutip]"`. For optional plots, install `.[plot]`.
 
 ## Modules
 
 - `physics.py`: transition, VUV intensity / M1 Rabi estimate, ion spacing,
   normal-mode frequencies and Lamb-Dicke parameter.
-- `nuclear.py`: rotating-frame driven two-level model and a ten-state
-  ground/excited nuclear-spin model.
-- `ms_gate.py`: two-ion, single-mode, time-dependent spin-dependent-force
-  evolution with explicit Fock-space truncation.
+- `nuclear_scipy.py`: default rotating-frame driven two-level model and a
+  ten-state ground/excited nuclear-spin model, integrated with SciPy.
+- `ms_scipy.py`: default two-ion, single-mode, time-dependent
+  spin-dependent-force evolution with explicit Fock-space truncation.
+- `nuclear.py`, `ms_gate.py`: optional QuTiP implementations of those models.
 - `readout.py`: Poisson threshold errors, Wilson confidence intervals and
   seeded Monte Carlo count sampling.
 - `errors.py`: sampled amplitude, detuning and dephasing errors with
@@ -89,3 +91,15 @@ diagnostic. Converge the Fock cutoff and time step, then add measured mode
 frequencies, heating, spectator modes, optical phase noise, transport, and
 calibrated pulse envelopes before interpreting results as hardware
 predictions.
+
+The SciPy motional model currently assumes the motional ground state (nbar=0);
+it raises an explicit error for nonzero thermal occupation. The optional
+QuTiP model supports a thermal initial state, but needs separate validation.
+
+## Validation and example outputs
+
+The test suite checks the NumPy/SciPy dynamics, checks the optional QuTiP
+dynamics when QuTiP is importable, compares the two motional solvers, and
+exercises the end-to-end command-line workflow. Example output files are in
+`examples/run-results/`. They are simulations under the stated assumptions,
+not experimental measurements or a validated device specification.
