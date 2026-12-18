@@ -1,0 +1,8 @@
+Two-Photon Raman Rabi Frequency
+
+Formula or requirement:
+Omega_1Q=Omega1*Omega2/(2*Delta_opt)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

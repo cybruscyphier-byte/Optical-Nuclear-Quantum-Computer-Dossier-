@@ -1,0 +1,8 @@
+{
+  "id": "laser_rin",
+  "name": "Laser Intensity Noise PSD / RIN",
+  "formula": "Delta_Omega/Omega < 1e-3",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "waist_spacing",
+  "name": "Optical Beam Waist vs. Ion Spacing",
+  "formula": "w0 < d_min/2",
+  "kind": "core",
+  "defaults": {
+    "waist_m": 1.5e-06
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

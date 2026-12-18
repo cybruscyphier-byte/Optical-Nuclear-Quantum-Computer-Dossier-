@@ -1,0 +1,8 @@
+Laser Intensity Noise PSD / RIN
+
+Formula or requirement:
+Delta_Omega/Omega < 1e-3
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

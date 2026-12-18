@@ -1,0 +1,12 @@
+Laser Phase / Frequency Noise & Linewidth
+=========================================
+
+Formula: Delta_nu << 1/tau_gate
+Status: CALIBRATION_TARGET
+
+laser: {'vuv_wavelength_nm': 148.3821, 'vuv_linewidth_hz_room': 1.0, 'vuv_linewidth_hz_cryo': 10.0, 'rin_dbc_hz': -120.0, 'rms_jitter_fraction': 0.001, 'bb1_tolerance': 0.012, 'diode_linewidth_hz': 100000.0, 'diode_rin_dbc_hz': -130.0}
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

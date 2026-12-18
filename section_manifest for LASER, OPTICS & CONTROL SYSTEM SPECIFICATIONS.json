@@ -1,0 +1,58 @@
+{
+  "item_count": 10,
+  "items": [
+    {
+      "formula": "w0 < d_min/2",
+      "id": "waist_spacing",
+      "name": "Optical Beam Waist vs. Ion Spacing"
+    },
+    {
+      "formula": "Omega_neighbor/Omega_target < 1e-2",
+      "id": "neighbor_crosstalk",
+      "name": "Neighbor Optical Amplitude Crosstalk"
+    },
+    {
+      "formula": "Omega_1Q=Omega1*Omega2/(2*Delta_opt)",
+      "id": "raman_rabi",
+      "name": "Two-Photon Raman Rabi Frequency"
+    },
+    {
+      "formula": "Delta_opt >> Gamma, omega0",
+      "id": "optical_detuning",
+      "name": "Optical Detuning for Raman Gates"
+    },
+    {
+      "formula": "delta_AC=(Omega1^2-Omega2^2)/(4*Delta_opt)=0",
+      "id": "ac_stark",
+      "name": "Differential AC Stark Shift Compensation"
+    },
+    {
+      "formula": "Delta_Omega/Omega < 1e-3",
+      "id": "laser_rin",
+      "name": "Laser Intensity Noise PSD / RIN"
+    },
+    {
+      "formula": "Delta_nu << 1/tau_gate",
+      "id": "laser_phase_linewidth",
+      "name": "Laser Phase / Frequency Noise & Linewidth"
+    },
+    {
+      "formula": "Delta_phi < 1e-4 rad",
+      "id": "phase_resolution",
+      "name": "LO / RF Synthesizer Phase Resolution"
+    },
+    {
+      "formula": "Delta_V/V < 10 ppm",
+      "id": "rf_voltage_stability",
+      "name": "RF Trap Voltage Amplitude Stability"
+    },
+    {
+      "formula": "Delta_B < 10-100 uG",
+      "id": "magnetic_stability",
+      "name": "Ambient Magnetic Field Stability / Shielding"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "5. LASER, OPTICS & CONTROL SYSTEM SPECIFICATIONS",
+  "status": "PRE-FABRICATION DOSSIER"
+}

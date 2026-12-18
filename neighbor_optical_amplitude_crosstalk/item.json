@@ -1,0 +1,8 @@
+{
+  "id": "neighbor_crosstalk",
+  "name": "Neighbor Optical Amplitude Crosstalk",
+  "formula": "Omega_neighbor/Omega_target < 1e-2",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

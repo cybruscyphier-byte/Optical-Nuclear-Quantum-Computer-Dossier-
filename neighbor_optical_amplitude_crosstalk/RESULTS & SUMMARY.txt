@@ -1,0 +1,18 @@
+Neighbor Optical Amplitude Crosstalk
+====================================
+
+Formula: Omega_neighbor/Omega_target < 1e-2
+Status: PASS
+
+waist_um: 1.5
+spacing_a_um: 5.77
+spacing_b_um: 4.55
+neighbor_db_a: -128.5
+neighbor_db_b: -79.92
+neighbor_error_b: 2.4e-08
+zone_db: -150.0
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

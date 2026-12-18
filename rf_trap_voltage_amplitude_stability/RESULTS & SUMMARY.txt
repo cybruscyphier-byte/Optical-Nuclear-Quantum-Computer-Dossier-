@@ -1,0 +1,15 @@
+RF Trap Voltage Amplitude Stability
+===================================
+
+Formula: Delta_V/V < 10 ppm
+Status: SUPPORTED_FORMULA
+
+formula: Delta_V/V < 10 ppm
+defaults: {}
+status: SUPPORTED_FORMULA
+explanation: The formula and its output interface are retained for independent replay.
+required_input: Measured apparatus data or an externally sourced dataset if hardware validation is intended.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

@@ -1,0 +1,8 @@
+RF Trap Voltage Amplitude Stability
+
+Formula or requirement:
+Delta_V/V < 10 ppm
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

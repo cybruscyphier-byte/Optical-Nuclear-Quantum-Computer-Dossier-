@@ -1,0 +1,10 @@
+{
+  "id": "raman_rabi",
+  "name": "Two-Photon Raman Rabi Frequency",
+  "formula": "Omega_1Q=Omega1*Omega2/(2*Delta_opt)",
+  "kind": "formula",
+  "defaults": {
+    "type": "raman_rabi"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "phase_resolution",
+  "name": "LO / RF Synthesizer Phase Resolution",
+  "formula": "Delta_phi < 1e-4 rad",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

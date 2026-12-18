@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "Delta_B < 10-100 uG",
+  "item_id": "magnetic_stability",
+  "item_name": "Ambient Magnetic Field Stability / Shielding",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "defaults": {},
+    "explanation": "The formula and its output interface are retained for independent replay.",
+    "formula": "Delta_B < 10-100 uG",
+    "required_input": "Measured apparatus data or an externally sourced dataset if hardware validation is intended.",
+    "status": "SUPPORTED_FORMULA"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPORTED_FORMULA"
+}

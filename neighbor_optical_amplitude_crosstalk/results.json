@@ -1,0 +1,28 @@
+{
+  "dataset": null,
+  "formula": "Omega_neighbor/Omega_target < 1e-2",
+  "item_id": "neighbor_crosstalk",
+  "item_name": "Neighbor Optical Amplitude Crosstalk",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "neighbor_db_a": -128.5,
+    "neighbor_db_b": -79.92,
+    "neighbor_error_b": 2.4e-08,
+    "spacing_a_um": 5.77,
+    "spacing_b_um": 4.55,
+    "status": "PASS",
+    "waist_um": 1.5,
+    "zone_db": -150.0
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

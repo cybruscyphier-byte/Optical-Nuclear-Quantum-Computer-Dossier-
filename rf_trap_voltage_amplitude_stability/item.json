@@ -1,0 +1,8 @@
+{
+  "id": "rf_voltage_stability",
+  "name": "RF Trap Voltage Amplitude Stability",
+  "formula": "Delta_V/V < 10 ppm",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": null,
+  "formula": "Omega_1Q=Omega1*Omega2/(2*Delta_opt)",
+  "item_id": "raman_rabi",
+  "item_name": "Two-Photon Raman Rabi Frequency",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "detuning_rad_s": 628318530.7179586,
+    "note": "Illustrative 1 MHz beams and 100 MHz detuning demonstrate the supplied Raman relation.",
+    "omega1_rad_s": 6283185.307179586,
+    "omega1q_hz": 5000.0,
+    "omega1q_rad_s": 31415.926535897932,
+    "omega2_rad_s": 6283185.307179586,
+    "status": "FORMULA_CHECK"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "FORMULA_CHECK"
+}

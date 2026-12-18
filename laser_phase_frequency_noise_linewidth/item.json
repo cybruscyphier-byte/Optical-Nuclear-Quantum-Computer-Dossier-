@@ -1,0 +1,8 @@
+{
+  "id": "laser_phase_linewidth",
+  "name": "Laser Phase / Frequency Noise & Linewidth",
+  "formula": "Delta_nu << 1/tau_gate",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

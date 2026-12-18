@@ -1,0 +1,8 @@
+Differential AC Stark Shift Compensation
+
+Formula or requirement:
+delta_AC=(Omega1^2-Omega2^2)/(4*Delta_opt)=0
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

@@ -1,0 +1,10 @@
+{
+  "id": "ac_stark",
+  "name": "Differential AC Stark Shift Compensation",
+  "formula": "delta_AC=(Omega1^2-Omega2^2)/(4*Delta_opt)=0",
+  "kind": "formula",
+  "defaults": {
+    "type": "ac_stark"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}
