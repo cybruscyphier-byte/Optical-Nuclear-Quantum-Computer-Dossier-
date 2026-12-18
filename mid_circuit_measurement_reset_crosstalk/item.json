@@ -1,0 +1,8 @@
+{
+  "id": "mc_mr_crosstalk",
+  "name": "Mid-Circuit Measurement & Reset Crosstalk",
+  "formula": "eps_MCMR < 1e-3",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

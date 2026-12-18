@@ -1,0 +1,8 @@
+{
+  "id": "spam_error",
+  "name": "Total SPAM Error",
+  "formula": "eps_SPAM < 1e-3",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

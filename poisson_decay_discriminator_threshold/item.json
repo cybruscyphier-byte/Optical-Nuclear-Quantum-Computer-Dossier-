@@ -1,0 +1,11 @@
+{
+  "id": "threshold_discriminator",
+  "name": "Poisson / Decay Discriminator Threshold",
+  "formula": "N_threshold minimizing equal error",
+  "kind": "core",
+  "defaults": {
+    "bright_mean": 93.5,
+    "dark_mean": 0.023
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

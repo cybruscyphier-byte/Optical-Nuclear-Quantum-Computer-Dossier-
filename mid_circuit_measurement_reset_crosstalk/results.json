@@ -1,0 +1,37 @@
+{
+  "dataset": null,
+  "formula": "eps_MCMR < 1e-3",
+  "item_id": "mc_mr_crosstalk",
+  "item_name": "Mid-Circuit Measurement & Reset Crosstalk",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "physical_hardware_measured": 0,
+    "readout": {
+      "bright_conservative": 41.6,
+      "bright_mean": 93.5,
+      "collection_efficiency": 0.02293,
+      "dark_mean_high": 0.025,
+      "dark_mean_low": 0.021,
+      "f_practical_high": 0.9998,
+      "f_practical_low": 0.9995,
+      "f_theory": 0.99999,
+      "gamma_hz": 11435397.259066846,
+      "na": 0.55,
+      "saturation": 2.5,
+      "threshold": 5,
+      "window_ms": 1.0
+    },
+    "status": "PRE_FABRICATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET"
+}

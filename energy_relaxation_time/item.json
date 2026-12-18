@@ -1,0 +1,8 @@
+{
+  "id": "t1",
+  "name": "Energy Relaxation Time",
+  "formula": "T1 > 10 s",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

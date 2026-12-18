@@ -1,0 +1,8 @@
+{
+  "id": "t2_star",
+  "name": "Ramsey Dephasing Time",
+  "formula": "T2* > 10-500 ms",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

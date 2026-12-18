@@ -1,0 +1,63 @@
+{
+  "item_count": 11,
+  "items": [
+    {
+      "formula": "P(|1> residual) < 5e-4",
+      "id": "pumping_fidelity",
+      "name": "Optical Pumping Fidelity"
+    },
+    {
+      "formula": "N1 >= 15-30 photons/shot",
+      "id": "bright_count",
+      "name": "Bright State Mean Count"
+    },
+    {
+      "formula": "N0 < 0.5 photons/shot",
+      "id": "dark_count",
+      "name": "Dark State Mean Count"
+    },
+    {
+      "formula": "N_threshold minimizing equal error",
+      "id": "threshold_discriminator",
+      "name": "Poisson / Decay Discriminator Threshold"
+    },
+    {
+      "formula": "eps_SPAM < 1e-3",
+      "id": "spam_error",
+      "name": "Total SPAM Error"
+    },
+    {
+      "formula": "measured leakage rate during readout",
+      "id": "readout_leakage",
+      "name": "Off-Resonant Depumping / Shelving Leakage"
+    },
+    {
+      "formula": "eps_MCMR < 1e-3",
+      "id": "mc_mr_crosstalk",
+      "name": "Mid-Circuit Measurement & Reset Crosstalk"
+    },
+    {
+      "formula": "T1 > 10 s",
+      "id": "t1",
+      "name": "Energy Relaxation Time"
+    },
+    {
+      "formula": "T2* > 10-500 ms",
+      "id": "t2_star",
+      "name": "Ramsey Dephasing Time"
+    },
+    {
+      "formula": "T2 > 0.5-10 s",
+      "id": "t2_echo",
+      "name": "Hahn-Echo / DD Coherence Time"
+    },
+    {
+      "formula": "T2_motional >> tau_2Q",
+      "id": "motional_t2",
+      "name": "Motional Coherence Time"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "6. COHERENCE & SPAM VERIFICATION METRICS",
+  "status": "PRE-FABRICATION DOSSIER"
+}

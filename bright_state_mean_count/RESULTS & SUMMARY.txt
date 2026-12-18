@@ -1,0 +1,16 @@
+Bright State Mean Count
+=======================
+
+Formula: N1 >= 15-30 photons/shot
+Status: PRE_FABRICATION_TARGET
+
+bright_mean_target: 93.5
+conservative_count: 41.6
+window_ms: 1.0
+target_pass: True
+physical_hardware_measured: 0
+status: PRE_FABRICATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

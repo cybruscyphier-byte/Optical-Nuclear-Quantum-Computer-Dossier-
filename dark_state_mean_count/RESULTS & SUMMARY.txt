@@ -1,0 +1,15 @@
+Dark State Mean Count
+=====================
+
+Formula: N0 < 0.5 photons/shot
+Status: PRE_FABRICATION_TARGET
+
+dark_mean_range: [0.021, 0.025]
+window_ms: 1.0
+target_pass: True
+physical_hardware_measured: 0
+status: PRE_FABRICATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

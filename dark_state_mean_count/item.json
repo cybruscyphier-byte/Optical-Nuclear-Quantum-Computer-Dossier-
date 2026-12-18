@@ -1,0 +1,10 @@
+{
+  "id": "dark_count",
+  "name": "Dark State Mean Count",
+  "formula": "N0 < 0.5 photons/shot",
+  "kind": "core",
+  "defaults": {
+    "dark_mean": 0.023
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,31 @@
+{
+  "dataset": null,
+  "formula": "N_threshold minimizing equal error",
+  "item_id": "threshold_discriminator",
+  "item_name": "Poisson / Decay Discriminator Threshold",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "false_bright": 9.207207924350097e-19,
+    "false_dark": 3.3121945479633094e-31,
+    "optimized_fidelity": 1.0,
+    "optimized_threshold": 8,
+    "practical_range": [
+      0.9995,
+      0.9998
+    ],
+    "status": "PASS",
+    "supplied_theory_fidelity": 0.99999,
+    "threshold": 5
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

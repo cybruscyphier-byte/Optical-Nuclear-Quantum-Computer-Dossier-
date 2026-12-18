@@ -1,0 +1,17 @@
+Ramsey Dephasing Time
+=====================
+
+Formula: T2* > 10-500 ms
+Status: CALIBRATION_TARGET
+
+t1_isomer_s: 1740.0
+t1_spin_years: 7932.0
+t2_star_s: 10.0
+t2_optical_s: 100.0
+t2_storage_s: 1000.0
+physical_hardware_measured: 0
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

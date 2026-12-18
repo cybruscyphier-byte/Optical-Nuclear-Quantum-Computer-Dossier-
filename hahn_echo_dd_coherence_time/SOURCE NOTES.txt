@@ -1,0 +1,8 @@
+Hahn-Echo / DD Coherence Time
+
+Formula or requirement:
+T2 > 0.5-10 s
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

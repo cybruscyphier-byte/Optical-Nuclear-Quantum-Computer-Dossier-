@@ -1,0 +1,8 @@
+{
+  "id": "readout_leakage",
+  "name": "Off-Resonant Depumping / Shelving Leakage",
+  "formula": "measured leakage rate during readout",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

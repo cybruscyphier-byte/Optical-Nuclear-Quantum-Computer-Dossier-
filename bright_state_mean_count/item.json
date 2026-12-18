@@ -1,0 +1,10 @@
+{
+  "id": "bright_count",
+  "name": "Bright State Mean Count",
+  "formula": "N1 >= 15-30 photons/shot",
+  "kind": "core",
+  "defaults": {
+    "bright_mean": 93.5
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

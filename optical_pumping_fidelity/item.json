@@ -1,0 +1,8 @@
+{
+  "id": "pumping_fidelity",
+  "name": "Optical Pumping Fidelity",
+  "formula": "P(|1> residual) < 5e-4",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

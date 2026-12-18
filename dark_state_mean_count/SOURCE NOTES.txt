@@ -1,0 +1,8 @@
+Dark State Mean Count
+
+Formula or requirement:
+N0 < 0.5 photons/shot
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

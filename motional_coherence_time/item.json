@@ -1,0 +1,8 @@
+{
+  "id": "motional_t2",
+  "name": "Motional Coherence Time",
+  "formula": "T2_motional >> tau_2Q",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

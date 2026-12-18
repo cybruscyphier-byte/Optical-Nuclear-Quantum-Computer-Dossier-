@@ -1,0 +1,26 @@
+{
+  "dataset": null,
+  "formula": "N1 >= 15-30 photons/shot",
+  "item_id": "bright_count",
+  "item_name": "Bright State Mean Count",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "bright_mean_target": 93.5,
+    "conservative_count": 41.6,
+    "physical_hardware_measured": 0,
+    "status": "PRE_FABRICATION_TARGET",
+    "target_pass": true,
+    "window_ms": 1.0
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET"
+}
