@@ -1,0 +1,26 @@
+{
+  "dataset": null,
+  "formula": "repeated syndrome survival",
+  "item_id": "logical_break_even",
+  "item_name": "Logical Qubit Break-Even / QEC Survival",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "physical_hardware_measured": 0,
+    "qst_settings": 16,
+    "qst_shots_per_setting": 1000,
+    "qst_target": 0.999,
+    "qst_total_shots": 16000,
+    "status": "PRE_FABRICATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET"
+}

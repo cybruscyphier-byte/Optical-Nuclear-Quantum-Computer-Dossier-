@@ -1,0 +1,8 @@
+{
+  "id": "layer_fidelity",
+  "name": "Layer Fidelity & Mirror Benchmarking",
+  "formula": "reported layer fidelity",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

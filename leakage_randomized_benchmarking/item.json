@@ -1,0 +1,8 @@
+{
+  "id": "lrb",
+  "name": "Leakage Randomized Benchmarking",
+  "formula": "L1<1e-4",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

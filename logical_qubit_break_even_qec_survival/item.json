@@ -1,0 +1,8 @@
+{
+  "id": "logical_break_even",
+  "name": "Logical Qubit Break-Even / QEC Survival",
+  "formula": "repeated syndrome survival",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

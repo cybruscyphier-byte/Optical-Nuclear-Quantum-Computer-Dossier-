@@ -1,0 +1,128 @@
+{
+  "benchmarks": {
+    "bb1_pi_pulse_us": 5.0,
+    "five_qubit_qft_fidelity": 0.992284,
+    "one_qubit_fidelity": 0.9999833,
+    "physical_hardware_counts": 0,
+    "qnd_histogram_max": 10000,
+    "qnd_histogram_min": 1000,
+    "qnd_practical_fidelity": 0.9998,
+    "qnd_threshold": 5,
+    "qst_settings": 16,
+    "qst_shots_per_setting": 1000,
+    "qst_target": 0.999,
+    "qst_total_shots": 16000,
+    "steane_ler_per_cycle": 1e-06,
+    "stretch_ms_gate_us": 100.0,
+    "two_qubit_fidelity": 0.999642
+  },
+  "coherence": {
+    "t1_isomer_s": 1740.0,
+    "t1_spin_years": 7932.0,
+    "t2_optical_s": 100.0,
+    "t2_star_s": 10.0,
+    "t2_storage_s": 1000.0
+  },
+  "constants": {
+    "charge_c": 4.80653e-19,
+    "half_life_s": 1206.0,
+    "ion": "229Th3+",
+    "lifetime_s": 1740.0,
+    "mass_amu": 229.03176,
+    "mass_kg": 3.80316e-25,
+    "nu0_hz": 2020407384335000.0,
+    "transition_wavelength_nm": 148.3821
+  },
+  "crosstalk": {
+    "com_stretch_max_hz": 1252000.0,
+    "com_stretch_min_hz": 878000.0,
+    "gate_detuning_hz": 10000.0,
+    "neighbor_db_a": -128.5,
+    "neighbor_db_b": -79.92,
+    "neighbor_error_b": 2.4e-08,
+    "spacing_a_um": 5.77,
+    "spacing_b_um": 4.55,
+    "waist_um": 1.5,
+    "zone_db": -150.0
+  },
+  "heating": {
+    "cryo_goal_n_dot_eff": 0.1,
+    "cryo_goal_se": 9.07e-16,
+    "cryo_stretch_n_dot_upper": 5.0,
+    "cryo_stretch_se_upper": 4.53e-14,
+    "room_com_n_dot": 336.0,
+    "room_com_se_v2_m2_hz": 1.47e-12,
+    "room_stretch_n_dot_eff": 0.672,
+    "room_stretch_se_v2_m2_hz": 6.09e-15
+  },
+  "laser": {
+    "bb1_tolerance": 0.012,
+    "diode_linewidth_hz": 100000.0,
+    "diode_rin_dbc_hz": -130.0,
+    "rin_dbc_hz": -120.0,
+    "rms_jitter_fraction": 0.001,
+    "vuv_linewidth_hz_cryo": 10.0,
+    "vuv_linewidth_hz_room": 1.0,
+    "vuv_wavelength_nm": 148.3821
+  },
+  "micromotion": {
+    "beta_mm": 0.00885,
+    "dc_stark_fraction": -1e-21,
+    "delta_x_dc_nm": 1.11,
+    "second_order_doppler_fraction": -3.9e-21,
+    "stray_field_v_m": 0.5,
+    "v_emm_m_s": 0.0374,
+    "x_emm_nm": 0.209
+  },
+  "readout": {
+    "bright_conservative": 41.6,
+    "bright_mean": 93.5,
+    "collection_efficiency": 0.02293,
+    "dark_mean_high": 0.025,
+    "dark_mean_low": 0.021,
+    "f_practical_high": 0.9998,
+    "f_practical_low": 0.9995,
+    "f_theory": 0.99999,
+    "gamma_hz": 11435397.259066846,
+    "na": 0.55,
+    "saturation": 2.5,
+    "threshold": 5,
+    "window_ms": 1.0
+  },
+  "transport": {
+    "adiabaticity_parameter": 0.0053,
+    "dac_bits": "16-20",
+    "dac_rate_ms_s": "50-100",
+    "heating_phonons_per_hop": 0.05,
+    "peak_acceleration_m_s2": 2310000.0,
+    "peak_velocity_m_s": 18.75,
+    "shuttle_time_us": 25.0,
+    "swap_fidelity": 0.99995,
+    "voltage_sweep_v": "5-15",
+    "zone_hop_um": 250.0
+  },
+  "trap": {
+    "a_r": -0.00355,
+    "a_z": 0.00709,
+    "d_surface_um": 120.0,
+    "kappa_z_a_v_m2": 45000000.0,
+    "kappa_z_b_v_m2": 91300000.0,
+    "nu_r_hz": 3800000.0,
+    "nu_rf_hz": 28500000.0,
+    "nu_stretch_a_hz": 2078500.0,
+    "nu_stretch_b_hz": 2961800.0,
+    "nu_z_a_hz": 1200000.0,
+    "nu_z_b_hz": 1710000.0,
+    "q_rf": 0.3771,
+    "r0_um": 307.0,
+    "spacing_a_um": 5.77,
+    "spacing_b_um": 4.55,
+    "v_rf_v": 450.0
+  },
+  "vacuum": {
+    "cryo_pressure_torr": 1e-14,
+    "h2_langevin_m3_s": 4.43e-15,
+    "room_collision_interval_s": 702.0,
+    "room_pressure_torr": 1e-11
+  }
+}

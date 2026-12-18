@@ -1,0 +1,50 @@
+{
+  "dataset": null,
+  "formula": "F_Bell>=0.998",
+  "item_id": "bell_parity",
+  "item_name": "Bell-State Parity Contrast",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "physical_hardware_measured": 0,
+    "status": "PRE_FABRICATION_TARGET",
+    "target_bell_fidelity": 0.998
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET",
+  "tool_checks": {
+    "qiskit": {
+      "aer": {
+        "counts": {
+          "0": 50,
+          "1": 50
+        },
+        "status": "PASS"
+      },
+      "operations": {
+        "barrier": 1,
+        "h": 1,
+        "measure": 1
+      },
+      "qiskit": "1.3.0",
+      "status": "PASS"
+    },
+    "quantumoptics_julia": {
+      "output": "QuantumOptics.jl loaded\nspin basis dimension=2",
+      "status": "PASS"
+    },
+    "qutip": {
+      "qutip": "5.3.1",
+      "sigma_x_population": 1.0,
+      "status": "PASS"
+    }
+  }
+}

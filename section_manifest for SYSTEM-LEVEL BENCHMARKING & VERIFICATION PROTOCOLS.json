@@ -1,0 +1,68 @@
+{
+  "item_count": 12,
+  "items": [
+    {
+      "formula": "20 or more pi-pulse sequence",
+      "id": "rabi_decay",
+      "name": "Rabi Contrast Decay Fit"
+    },
+    {
+      "formula": "F(m)=A*p^m+B; eps_1Q<1e-4",
+      "id": "rb_1q",
+      "name": "1Q Randomized Benchmarking"
+    },
+    {
+      "formula": "eps_2Q<1e-3",
+      "id": "rb_2q",
+      "name": "2Q Randomized Benchmarking / Direct RB"
+    },
+    {
+      "formula": "eps_sim/eps_isolated ~1",
+      "id": "simultaneous_rb",
+      "name": "Simultaneous RB / Parallel Crosstalk"
+    },
+    {
+      "formula": "F_Bell>=0.998",
+      "id": "bell_parity",
+      "name": "Bell-State Parity Contrast"
+    },
+    {
+      "formula": "complete Choi matrix and diamond norm",
+      "id": "gst",
+      "name": "Gate Set Tomography"
+    },
+    {
+      "formula": "L1<1e-4",
+      "id": "lrb",
+      "name": "Leakage Randomized Benchmarking"
+    },
+    {
+      "formula": "verify theta in (0, pi]",
+      "id": "su4_fidelity",
+      "name": "Arbitrary-Angle SU(4) / Rzz Fidelity"
+    },
+    {
+      "formula": "QV=2^n with heavy output >2/3",
+      "id": "quantum_volume",
+      "name": "Quantum Volume"
+    },
+    {
+      "formula": "validated system-level metric",
+      "id": "algorithmic_qubits",
+      "name": "Algorithmic Qubits (#AQ)"
+    },
+    {
+      "formula": "reported layer fidelity",
+      "id": "layer_fidelity",
+      "name": "Layer Fidelity & Mirror Benchmarking"
+    },
+    {
+      "formula": "repeated syndrome survival",
+      "id": "logical_break_even",
+      "name": "Logical Qubit Break-Even / QEC Survival"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "8. SYSTEM-LEVEL BENCHMARKING & VERIFICATION PROTOCOLS",
+  "status": "PRE-FABRICATION DOSSIER"
+}

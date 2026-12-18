@@ -1,0 +1,13 @@
+Bell-State Parity Contrast
+==========================
+
+Formula: F_Bell>=0.998
+Status: PRE_FABRICATION_TARGET
+
+target_bell_fidelity: 0.998
+physical_hardware_measured: 0
+status: PRE_FABRICATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

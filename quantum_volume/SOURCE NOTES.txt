@@ -1,0 +1,8 @@
+Quantum Volume
+
+Formula or requirement:
+QV=2^n with heavy output >2/3
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

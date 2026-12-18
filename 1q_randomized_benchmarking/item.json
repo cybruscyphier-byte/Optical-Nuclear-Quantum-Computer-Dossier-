@@ -1,0 +1,8 @@
+{
+  "id": "rb_1q",
+  "name": "1Q Randomized Benchmarking",
+  "formula": "F(m)=A*p^m+B; eps_1Q<1e-4",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

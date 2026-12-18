@@ -1,0 +1,8 @@
+{
+  "id": "algorithmic_qubits",
+  "name": "Algorithmic Qubits (#AQ)",
+  "formula": "validated system-level metric",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

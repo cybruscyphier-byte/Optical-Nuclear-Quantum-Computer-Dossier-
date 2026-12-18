@@ -1,0 +1,8 @@
+Leakage Randomized Benchmarking
+
+Formula or requirement:
+L1<1e-4
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

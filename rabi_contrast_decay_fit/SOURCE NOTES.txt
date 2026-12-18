@@ -1,0 +1,8 @@
+Rabi Contrast Decay Fit
+
+Formula or requirement:
+20 or more pi-pulse sequence
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

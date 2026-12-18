@@ -1,0 +1,23 @@
+{
+  "authoritative_source": "229Th3plus_authoritative_calibration.json",
+  "calibration_status": "Engineering targets and simulations; live hardware validation pending",
+  "constants": {
+    "charge_c": 4.80653e-19,
+    "half_life_s": 1206.0,
+    "ion": "229Th3+",
+    "lifetime_s": 1740.0,
+    "mass_amu": 229.03176,
+    "mass_kg": 3.80316e-25,
+    "nu0_hz": 2020407384335000.0,
+    "transition_wavelength_nm": 148.3821
+  },
+  "item": {
+    "defaults": {},
+    "formula": "20 or more pi-pulse sequence",
+    "id": "rabi_decay",
+    "kind": "measurement",
+    "name": "Rabi Contrast Decay Fit",
+    "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+  },
+  "physical_hardware_count": 0
+}

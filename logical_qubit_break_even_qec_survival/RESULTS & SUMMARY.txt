@@ -1,0 +1,16 @@
+Logical Qubit Break-Even / QEC Survival
+=======================================
+
+Formula: repeated syndrome survival
+Status: PRE_FABRICATION_TARGET
+
+physical_hardware_measured: 0
+qst_settings: 16
+qst_shots_per_setting: 1000
+qst_total_shots: 16000
+qst_target: 0.999
+status: PRE_FABRICATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

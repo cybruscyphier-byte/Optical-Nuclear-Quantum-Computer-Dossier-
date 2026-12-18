@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "complete Choi matrix and diamond norm",
+  "item_id": "gst",
+  "item_name": "Gate Set Tomography",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "execution_requirement": "A raw hardware dataset is required before a measured benchmark is valid.",
+    "physical_hardware_measured": 0,
+    "qst_settings": 16,
+    "qst_shots_per_setting": 1000,
+    "status": "PRE_FABRICATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET"
+}

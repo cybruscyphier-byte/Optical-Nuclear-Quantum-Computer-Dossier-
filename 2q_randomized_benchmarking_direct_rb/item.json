@@ -1,0 +1,8 @@
+{
+  "id": "rb_2q",
+  "name": "2Q Randomized Benchmarking / Direct RB",
+  "formula": "eps_2Q<1e-3",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

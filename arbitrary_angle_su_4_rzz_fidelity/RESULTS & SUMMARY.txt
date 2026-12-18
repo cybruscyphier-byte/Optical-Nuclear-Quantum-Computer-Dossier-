@@ -1,0 +1,15 @@
+Arbitrary-Angle SU(4) / Rzz Fidelity
+====================================
+
+Formula: verify theta in (0, pi]
+Status: PRE_FABRICATION_TARGET
+
+physical_hardware_measured: 0
+qst_settings: 16
+qst_shots_per_setting: 1000
+status: PRE_FABRICATION_TARGET
+execution_requirement: A raw hardware dataset is required before a measured benchmark is valid.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

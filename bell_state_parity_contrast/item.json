@@ -1,0 +1,8 @@
+{
+  "id": "bell_parity",
+  "name": "Bell-State Parity Contrast",
+  "formula": "F_Bell>=0.998",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "su4_fidelity",
+  "name": "Arbitrary-Angle SU(4) / Rzz Fidelity",
+  "formula": "verify theta in (0, pi]",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

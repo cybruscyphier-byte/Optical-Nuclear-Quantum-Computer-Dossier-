@@ -1,0 +1,8 @@
+{
+  "id": "quantum_volume",
+  "name": "Quantum Volume",
+  "formula": "QV=2^n with heavy output >2/3",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

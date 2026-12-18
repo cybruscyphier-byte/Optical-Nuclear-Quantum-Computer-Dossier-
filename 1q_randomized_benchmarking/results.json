@@ -1,0 +1,52 @@
+{
+  "dataset": null,
+  "formula": "F(m)=A*p^m+B; eps_1Q<1e-4",
+  "item_id": "rb_1q",
+  "item_name": "1Q Randomized Benchmarking",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "execution_requirement": "A raw hardware dataset is required before a measured benchmark is valid.",
+    "physical_hardware_measured": 0,
+    "qst_settings": 16,
+    "qst_shots_per_setting": 1000,
+    "status": "PRE_FABRICATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PRE_FABRICATION_TARGET",
+  "tool_checks": {
+    "qiskit": {
+      "aer": {
+        "counts": {
+          "0": 48,
+          "1": 52
+        },
+        "status": "PASS"
+      },
+      "operations": {
+        "barrier": 1,
+        "h": 1,
+        "measure": 1
+      },
+      "qiskit": "1.3.0",
+      "status": "PASS"
+    },
+    "quantumoptics_julia": {
+      "output": "QuantumOptics.jl loaded\nspin basis dimension=2",
+      "status": "PASS"
+    },
+    "qutip": {
+      "qutip": "5.3.1",
+      "sigma_x_population": 1.0,
+      "status": "PASS"
+    }
+  }
+}
