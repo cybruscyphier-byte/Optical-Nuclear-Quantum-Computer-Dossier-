@@ -1,0 +1,11 @@
+{
+  "id": "zigzag",
+  "name": "Zigzag Structural Phase Transition Criterion",
+  "formula": "omega_r/omega_z > 0.73*N^0.86",
+  "kind": "core",
+  "defaults": {
+    "ratio": 3.1666666666666665,
+    "N": 3
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

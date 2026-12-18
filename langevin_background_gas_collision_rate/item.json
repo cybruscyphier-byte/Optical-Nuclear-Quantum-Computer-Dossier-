@@ -1,0 +1,10 @@
+{
+  "id": "langevin_collision",
+  "name": "Langevin Background Gas Collision Rate",
+  "formula": "Gamma_col = n_gas * k_Langevin (< 10^-4 s^-1/ion)",
+  "kind": "formula",
+  "defaults": {
+    "type": "langevin"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

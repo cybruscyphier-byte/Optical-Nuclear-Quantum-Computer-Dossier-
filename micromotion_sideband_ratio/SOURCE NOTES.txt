@@ -1,0 +1,8 @@
+Micromotion Sideband Ratio
+
+Formula or requirement:
+P(sideband)/P(carrier) < 10^-3
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

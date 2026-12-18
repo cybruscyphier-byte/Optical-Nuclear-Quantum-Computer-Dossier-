@@ -1,0 +1,10 @@
+{
+  "id": "mathieu_q",
+  "name": "Mathieu q_r",
+  "formula": "q_r = (2 * e * V_RF) / (M * Omega_RF^2 * r0^2); target 0.1 - 0.4",
+  "kind": "formula",
+  "defaults": {
+    "type": "mathieu_q"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

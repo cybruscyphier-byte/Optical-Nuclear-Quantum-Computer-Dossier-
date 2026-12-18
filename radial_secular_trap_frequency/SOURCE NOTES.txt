@@ -1,0 +1,8 @@
+Radial Secular Trap Frequency
+
+Formula or requirement:
+omega_r ~ (Omega_RF/2)*sqrt(a_r+q_r^2/2)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

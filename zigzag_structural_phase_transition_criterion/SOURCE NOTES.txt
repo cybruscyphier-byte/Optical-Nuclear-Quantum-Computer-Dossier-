@@ -1,0 +1,8 @@
+Zigzag Structural Phase Transition Criterion
+
+Formula or requirement:
+omega_r/omega_z > 0.73*N^0.86
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

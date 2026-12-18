@@ -1,0 +1,23 @@
+{
+  "dataset": null,
+  "formula": "P < 10^-11 Torr",
+  "item_id": "uhv_pressure",
+  "item_name": "Ultra-High Vacuum (UHV) Pressure",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "cryo_xhv_torr": 1e-14,
+    "room_uhv_torr": 1e-11,
+    "status": "CALIBRATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "normal_modes",
+  "name": "Normal Mode Eigenvectors & Eigenfrequencies",
+  "formula": "Coulomb + trap Hessian diagonalization",
+  "kind": "formula",
+  "defaults": {
+    "type": "normal_modes"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

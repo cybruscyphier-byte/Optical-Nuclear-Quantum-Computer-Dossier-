@@ -1,0 +1,32 @@
+{
+  "dataset": null,
+  "formula": "omega_r/omega_z > 0.73*N^0.86",
+  "item_id": "zigzag",
+  "item_name": "Zigzag Structural Phase Transition Criterion",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "ratio": 3.1666666666666665,
+    "required": 1.8777905069423566,
+    "status": "PASS",
+    "target_pass": true
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS",
+  "tool_checks": {
+    "lammps": {
+      "atoms": 32,
+      "lammmps_version": 20250722,
+      "status": "PASS",
+      "steps": 5
+    }
+  }
+}

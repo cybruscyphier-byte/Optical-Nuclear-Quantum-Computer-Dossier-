@@ -1,0 +1,29 @@
+{
+  "dataset": null,
+  "formula": "a_z = (4 * e * U_DC) / (M * Omega_RF^2 * z0^2); target |a| << q^2",
+  "item_id": "mathieu_a",
+  "item_name": "Mathieu a_z",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "a_r": -0.00355,
+    "a_z": 0.00709,
+    "nu_r_hz": 3800000.0,
+    "nu_rf_hz": 28500000.0,
+    "nu_z_a_hz": 1200000.0,
+    "q_rf": 0.3771,
+    "q_stability_target_pass": true,
+    "status": "CALIBRATION_TARGET",
+    "v_rf_v": 450.0
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

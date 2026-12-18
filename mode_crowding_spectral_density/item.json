@@ -1,0 +1,8 @@
+{
+  "id": "mode_crowding",
+  "name": "Mode Crowding / Spectral Density",
+  "formula": "minimum separation >> delta_gate",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

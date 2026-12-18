@@ -1,0 +1,10 @@
+{
+  "id": "radial_secular",
+  "name": "Radial Secular Trap Frequency",
+  "formula": "omega_r ~ (Omega_RF/2)*sqrt(a_r+q_r^2/2)",
+  "kind": "formula",
+  "defaults": {
+    "type": "radial_secular"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

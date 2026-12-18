@@ -1,0 +1,10 @@
+{
+  "id": "mathieu_a",
+  "name": "Mathieu a_z",
+  "formula": "a_z = (4 * e * U_DC) / (M * Omega_RF^2 * z0^2); target |a| << q^2",
+  "kind": "formula",
+  "defaults": {
+    "type": "mathieu_a"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,17 @@
+Motional Heating Rate
+=====================
+
+Formula: n_dot = e^2*S_E/(4*M*hbar*omega_m)
+Status: PASS
+
+mode_hz: 2078500.0
+room_com: {'n_dot': 336.0, 'se': 3.0470993097569857e-12}
+room_stretch: {'n_dot': 0.672, 'se': 6.09e-15}
+cryo_upper: {'n_dot': 5.0, 'se': 4.53e-14}
+cryo_goal: {'n_dot': 0.1, 'se': 9.07e-16}
+supplied_room_com_psd: 1.47e-12
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

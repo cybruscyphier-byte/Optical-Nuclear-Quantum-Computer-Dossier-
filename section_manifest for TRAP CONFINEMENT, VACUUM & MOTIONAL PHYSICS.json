@@ -1,0 +1,78 @@
+{
+  "item_count": 14,
+  "items": [
+    {
+      "formula": "P < 10^-11 Torr",
+      "id": "uhv_pressure",
+      "name": "Ultra-High Vacuum (UHV) Pressure"
+    },
+    {
+      "formula": "Gamma_col = n_gas * k_Langevin (< 10^-4 s^-1/ion)",
+      "id": "langevin_collision",
+      "name": "Langevin Background Gas Collision Rate"
+    },
+    {
+      "formula": "q_r = (2 * e * V_RF) / (M * Omega_RF^2 * r0^2); target 0.1 - 0.4",
+      "id": "mathieu_q",
+      "name": "Mathieu q_r"
+    },
+    {
+      "formula": "a_z = (4 * e * U_DC) / (M * Omega_RF^2 * z0^2); target |a| << q^2",
+      "id": "mathieu_a",
+      "name": "Mathieu a_z"
+    },
+    {
+      "formula": "omega_r ~ (Omega_RF/2)*sqrt(a_r+q_r^2/2)",
+      "id": "radial_secular",
+      "name": "Radial Secular Trap Frequency"
+    },
+    {
+      "formula": "omega_z = sqrt(2*kappa*e*U_DC/(M*z0^2))",
+      "id": "axial_secular",
+      "name": "Axial Secular Trap Frequency"
+    },
+    {
+      "formula": "omega_r/omega_z > 0.73*N^0.86",
+      "id": "zigzag",
+      "name": "Zigzag Structural Phase Transition Criterion"
+    },
+    {
+      "formula": "d_min formula with 2.018/N^0.559",
+      "id": "equilibrium_spacing",
+      "name": "Equilibrium Ion Positions & Minimum Spacing"
+    },
+    {
+      "formula": "Coulomb + trap Hessian diagonalization",
+      "id": "normal_modes",
+      "name": "Normal Mode Eigenvectors & Eigenfrequencies"
+    },
+    {
+      "formula": "minimum separation >> delta_gate",
+      "id": "mode_crowding",
+      "name": "Mode Crowding / Spectral Density"
+    },
+    {
+      "formula": "beta_mm = (Delta_k*x_mm)/2 < 0.05",
+      "id": "micromotion_index",
+      "name": "Excess Micromotion Modulation Index"
+    },
+    {
+      "formula": "P(sideband)/P(carrier) < 10^-3",
+      "id": "micromotion_sideband",
+      "name": "Micromotion Sideband Ratio"
+    },
+    {
+      "formula": "S_E(omega_m), approximate d^-4 scaling",
+      "id": "electric_field_noise",
+      "name": "Anomalous Electric-Field Noise PSD"
+    },
+    {
+      "formula": "n_dot = e^2*S_E/(4*M*hbar*omega_m)",
+      "id": "heating_rate",
+      "name": "Motional Heating Rate"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "2. TRAP CONFINEMENT, VACUUM & MOTIONAL PHYSICS",
+  "status": "PRE-FABRICATION DOSSIER"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "uhv_pressure",
+  "name": "Ultra-High Vacuum (UHV) Pressure",
+  "formula": "P < 10^-11 Torr",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

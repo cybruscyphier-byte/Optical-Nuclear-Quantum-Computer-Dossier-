@@ -1,0 +1,8 @@
+Mode Crowding / Spectral Density
+
+Formula or requirement:
+minimum separation >> delta_gate
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

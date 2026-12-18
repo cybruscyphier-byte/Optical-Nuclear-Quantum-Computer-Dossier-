@@ -1,0 +1,8 @@
+Mathieu a_z
+
+Formula or requirement:
+a_z = (4 * e * U_DC) / (M * Omega_RF^2 * z0^2); target |a| << q^2
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

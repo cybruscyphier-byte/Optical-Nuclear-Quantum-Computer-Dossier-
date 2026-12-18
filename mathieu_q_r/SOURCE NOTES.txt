@@ -1,0 +1,8 @@
+Mathieu q_r
+
+Formula or requirement:
+q_r = (2 * e * V_RF) / (M * Omega_RF^2 * r0^2); target 0.1 - 0.4
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

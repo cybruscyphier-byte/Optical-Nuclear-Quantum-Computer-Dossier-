@@ -1,0 +1,8 @@
+Langevin Background Gas Collision Rate
+
+Formula or requirement:
+Gamma_col = n_gas * k_Langevin (< 10^-4 s^-1/ion)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

@@ -1,0 +1,36 @@
+{
+  "dataset": null,
+  "formula": "Gamma_col = n_gas * k_Langevin (< 10^-4 s^-1/ion)",
+  "item_id": "langevin_collision",
+  "item_name": "Langevin Background Gas Collision Rate",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "langevin_coefficient_m3_s": 4.43e-15,
+    "pressures": {
+      "1e-11": {
+        "collision_rate_s_inv": 0.0014259392020226234,
+        "density_m3": 321882438379.8247,
+        "mean_interval_h": 0.19480338108648945,
+        "mean_interval_s": 701.2921719113621
+      },
+      "1e-14": {
+        "collision_rate_s_inv": 1.4259392020226237e-06,
+        "density_m3": 321882438.37982476,
+        "mean_interval_h": 194.8033810864894,
+        "mean_interval_s": 701292.1719113619
+      }
+    },
+    "status": "PASS"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

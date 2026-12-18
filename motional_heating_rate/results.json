@@ -1,0 +1,39 @@
+{
+  "dataset": null,
+  "formula": "n_dot = e^2*S_E/(4*M*hbar*omega_m)",
+  "item_id": "heating_rate",
+  "item_name": "Motional Heating Rate",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "cryo_goal": {
+      "n_dot": 0.1,
+      "se": 9.07e-16
+    },
+    "cryo_upper": {
+      "n_dot": 5.0,
+      "se": 4.53e-14
+    },
+    "mode_hz": 2078500.0,
+    "room_com": {
+      "n_dot": 336.0,
+      "se": 3.0470993097569857e-12
+    },
+    "room_stretch": {
+      "n_dot": 0.672,
+      "se": 6.09e-15
+    },
+    "status": "PASS",
+    "supplied_room_com_psd": 1.47e-12
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

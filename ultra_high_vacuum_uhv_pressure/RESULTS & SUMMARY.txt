@@ -1,0 +1,13 @@
+Ultra-High Vacuum (UHV) Pressure
+================================
+
+Formula: P < 10^-11 Torr
+Status: CALIBRATION_TARGET
+
+cryo_xhv_torr: 1e-14
+room_uhv_torr: 1e-11
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.
