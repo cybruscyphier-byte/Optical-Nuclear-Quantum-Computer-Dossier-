@@ -1,0 +1,10 @@
+{
+  "id": "raman_scatter_1q",
+  "name": "Spontaneous Raman Scattering Error (1Q)",
+  "formula": "eps_scat_1Q ~ pi*Gamma/Delta*branching",
+  "kind": "formula",
+  "defaults": {
+    "type": "raman_scatter"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

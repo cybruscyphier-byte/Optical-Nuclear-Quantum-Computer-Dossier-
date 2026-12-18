@@ -1,0 +1,10 @@
+{
+  "id": "dephasing_error",
+  "name": "Spin + Motional Dephasing Error",
+  "formula": "eps=tau/T2_spin+tau/T2_motional",
+  "kind": "formula",
+  "defaults": {
+    "type": "dephasing_error"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

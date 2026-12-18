@@ -1,0 +1,8 @@
+Spontaneous Scattering Infidelity (2Q)
+
+Formula or requirement:
+eps_scat_2Q=2*Gamma_scat*tau_MS
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

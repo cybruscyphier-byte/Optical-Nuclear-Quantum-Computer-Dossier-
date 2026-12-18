@@ -1,0 +1,8 @@
+{
+  "id": "spectator_crosstalk",
+  "name": "Spectator Motional Mode Crosstalk",
+  "formula": "sum|alpha_m|^2 for m!=gate",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

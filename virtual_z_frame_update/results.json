@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "tau_VZ=0 ns, eps_VZ=0",
+  "item_id": "virtual_z",
+  "item_name": "Virtual Z Frame Update",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "defaults": {},
+    "explanation": "The formula and its output interface are retained for independent replay.",
+    "formula": "tau_VZ=0 ns, eps_VZ=0",
+    "required_input": "Measured apparatus data or an externally sourced dataset if hardware validation is intended.",
+    "status": "SUPPORTED_FORMULA"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPORTED_FORMULA"
+}

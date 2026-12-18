@@ -1,0 +1,108 @@
+{
+  "item_count": 20,
+  "items": [
+    {
+      "formula": "R(theta,phi)=exp(-i theta/2(cos phi sx+sin phi sy))",
+      "id": "single_qubit_unitary",
+      "name": "Single-Qubit Unitary Evolution"
+    },
+    {
+      "formula": "tau_VZ=0 ns, eps_VZ=0",
+      "id": "virtual_z",
+      "name": "Virtual Z Frame Update"
+    },
+    {
+      "formula": "tau_pi=pi/Omega_1Q",
+      "id": "pi_pulse",
+      "name": "Single-Qubit Pulse Duration"
+    },
+    {
+      "formula": "Omega_n=Omega0 exp(-eta^2/2)L_n^0(eta^2)",
+      "id": "debye_waller",
+      "name": "Debye-Waller Rabi Attenuation"
+    },
+    {
+      "formula": "eps_scat_1Q ~ pi*Gamma/Delta*branching",
+      "id": "raman_scatter_1q",
+      "name": "Spontaneous Raman Scattering Error (1Q)"
+    },
+    {
+      "formula": "H_MS = hbar*eta*Omega/2*(sx1+sx2)*(a e^-idt+a^dag e^idt)",
+      "id": "ms_hamiltonian",
+      "name": "Molmer-Sorensen Interaction Hamiltonian"
+    },
+    {
+      "formula": "alpha(t)=eta*Omega/(2*delta)*(exp(i*delta*t)-1)",
+      "id": "ms_phase_trajectory",
+      "name": "MS Phase-Space Trajectory"
+    },
+    {
+      "formula": "delta*tau_MS=2*pi*K",
+      "id": "ms_loop_closure",
+      "name": "MS Loop Closure Condition"
+    },
+    {
+      "formula": "delta=2*sqrt(K)*eta*Omega",
+      "id": "ms_geometric_phase",
+      "name": "MS Geometric Phase Entangling Condition"
+    },
+    {
+      "formula": "tau_MS=2*pi*K/delta=pi*sqrt(K)/(eta*Omega)",
+      "id": "ms_gate_time",
+      "name": "MS Native 2-Qubit Gate Time"
+    },
+    {
+      "formula": "alpha_m(tau_MS)=0 for all modes",
+      "id": "ms_residual_displacement",
+      "name": "MS Residual Displacement Null"
+    },
+    {
+      "formula": "Phi_ij(tau_MS)=theta_ij/2",
+      "id": "ms_coupling_matrix",
+      "name": "MS Target Coupling Matrix"
+    },
+    {
+      "formula": "eps_heat=0.5*n_dot*tau_MS",
+      "id": "heating_infidelity",
+      "name": "Motional Heating Infidelity"
+    },
+    {
+      "formula": "eps_thermal=(pi^2/4)*eta^4*nbar*(nbar+1)",
+      "id": "thermal_infidelity",
+      "name": "Initial Thermal Motion Infidelity"
+    },
+    {
+      "formula": "eps_scat_2Q=2*Gamma_scat*tau_MS",
+      "id": "scatter_infidelity_2q",
+      "name": "Spontaneous Scattering Infidelity (2Q)"
+    },
+    {
+      "formula": "eps_carrier=Omega^2/(2*omega_m^2)",
+      "id": "carrier_excitation",
+      "name": "Off-Resonant Carrier Excitation"
+    },
+    {
+      "formula": "sum|alpha_m|^2 for m!=gate",
+      "id": "spectator_crosstalk",
+      "name": "Spectator Motional Mode Crosstalk"
+    },
+    {
+      "formula": "eps=tau/T2_spin+tau/T2_motional",
+      "id": "dephasing_error",
+      "name": "Spin + Motional Dephasing Error"
+    },
+    {
+      "formula": "eps=(pi^2/16)*(DeltaOmega/Omega)^2",
+      "id": "calibration_error",
+      "name": "Pulse Calibration / Intensity Drift Error"
+    },
+    {
+      "formula": "eps_total=sum channels <= 1e-3",
+      "id": "total_two_qubit",
+      "name": "Total 2Q Infidelity Target"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "7. GATE OPERATION & NOISE BUDGET EQUATIONS (SIMULATION VERIFICATION)",
+  "status": "PRE-FABRICATION DOSSIER"
+}

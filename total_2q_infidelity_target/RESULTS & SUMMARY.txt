@@ -1,0 +1,17 @@
+Total 2Q Infidelity Target
+==========================
+
+Formula: eps_total=sum channels <= 1e-3
+Status: PASS
+
+thermal_infidelity: 1.173508457818114e-05
+heating_infidelity: 3.36e-05
+calibration_infidelity: 6.168502750680848e-07
+total_model_infidelity: 4.595193485324922e-05
+engineering_two_qubit_target_infidelity: 0.00035799999999996945
+target_pass: True
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

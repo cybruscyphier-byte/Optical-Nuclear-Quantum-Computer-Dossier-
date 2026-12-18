@@ -1,0 +1,8 @@
+{
+  "id": "virtual_z",
+  "name": "Virtual Z Frame Update",
+  "formula": "tau_VZ=0 ns, eps_VZ=0",
+  "kind": "core",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,8 @@
+Spontaneous Raman Scattering Error (1Q)
+
+Formula or requirement:
+eps_scat_1Q ~ pi*Gamma/Delta*branching
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

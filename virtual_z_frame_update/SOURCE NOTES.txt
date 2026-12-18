@@ -1,0 +1,8 @@
+Virtual Z Frame Update
+
+Formula or requirement:
+tau_VZ=0 ns, eps_VZ=0
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

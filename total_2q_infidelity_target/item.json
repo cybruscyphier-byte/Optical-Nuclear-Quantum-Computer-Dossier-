@@ -1,0 +1,10 @@
+{
+  "id": "total_two_qubit",
+  "name": "Total 2Q Infidelity Target",
+  "formula": "eps_total=sum channels <= 1e-3",
+  "kind": "formula",
+  "defaults": {
+    "type": "total_infidelity"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

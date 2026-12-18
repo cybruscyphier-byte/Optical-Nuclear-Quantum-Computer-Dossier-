@@ -1,0 +1,8 @@
+Spin + Motional Dephasing Error
+
+Formula or requirement:
+eps=tau/T2_spin+tau/T2_motional
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

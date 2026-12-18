@@ -1,0 +1,10 @@
+{
+  "id": "scatter_infidelity_2q",
+  "name": "Spontaneous Scattering Infidelity (2Q)",
+  "formula": "eps_scat_2Q=2*Gamma_scat*tau_MS",
+  "kind": "formula",
+  "defaults": {
+    "type": "scatter_infidelity"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}
