@@ -1,0 +1,8 @@
+{
+  "id": "metastable_lifetime",
+  "name": "Metastable D-State Lifetime",
+  "formula": "tau_D >> tau_readout (e.g., > 1 s)",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

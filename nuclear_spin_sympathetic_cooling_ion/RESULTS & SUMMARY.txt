@@ -1,0 +1,15 @@
+Nuclear Spin (Sympathetic Cooling Ion)
+======================================
+
+Formula: I = 0 (zero hyperfine splitting)
+Status: CHECKLIST_VALUE
+
+nuclear_spin: 0.0
+manifold: I=0 sympathetic cooling ion
+hyperfine_splitting: Not applicable in a zero-nuclear-spin ion
+selected_role: Sympathetic cooling
+status: CHECKLIST_VALUE
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

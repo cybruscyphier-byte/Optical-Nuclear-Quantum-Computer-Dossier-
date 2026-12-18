@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "Delta_omega_Z2 = alpha_Z2 * B^2",
+  "item_id": "quadratic_zeeman",
+  "item_name": "Second-Order (Quadratic) Zeeman Shift",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "first_order_at_zero_field": "d omega/dB = 0 at B ~ 0",
+    "physical_hardware_measured": 0,
+    "quadratic_form": "Delta omega_Z2 = alpha_Z2 * B^2",
+    "required_evidence": "Measured or sourced alpha_Z2 and field calibration",
+    "status": "DATA_NOT_SUPPLIED"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "DATA_NOT_SUPPLIED"
+}

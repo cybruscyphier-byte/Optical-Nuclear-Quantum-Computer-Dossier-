@@ -1,0 +1,30 @@
+{
+  "dataset": null,
+  "formula": "Delta_FS = E(P_3/2) - E(P_1/2)",
+  "item_id": "fine_structure_splitting",
+  "item_name": "Excited-State Fine-Structure Splitting",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "physical_hardware_measured": 0,
+    "required_evidence": "Independent atomic spectroscopy or sourced atomic-structure calculation",
+    "status": "DATA_NOT_SUPPLIED"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "DATA_NOT_SUPPLIED",
+  "tool_checks": {
+    "grasp": {
+      "binaries": 47,
+      "location": "/root/grasp/bin/hf",
+      "status": "PASS"
+    }
+  }
+}

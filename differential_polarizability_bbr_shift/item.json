@@ -1,0 +1,8 @@
+{
+  "id": "bbr_shift",
+  "name": "Differential Polarizability & BBR Shift",
+  "formula": "Delta_nu_BBR",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

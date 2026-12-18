@@ -1,0 +1,8 @@
+{
+  "id": "nuclear_spin_sympathetic_ion",
+  "name": "Nuclear Spin (Sympathetic Cooling Ion)",
+  "formula": "I = 0 (zero hyperfine splitting)",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

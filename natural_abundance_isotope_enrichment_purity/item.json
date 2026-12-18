@@ -1,0 +1,8 @@
+{
+  "id": "isotope_enrichment",
+  "name": "Natural Abundance / Isotope Enrichment Purity",
+  "formula": "> 99% target isotope",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

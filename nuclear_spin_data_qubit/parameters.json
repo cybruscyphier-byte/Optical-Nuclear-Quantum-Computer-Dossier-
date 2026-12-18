@@ -1,0 +1,25 @@
+{
+  "authoritative_source": "229Th3plus_authoritative_calibration.json",
+  "calibration_status": "Engineering targets and simulations; live hardware validation pending",
+  "constants": {
+    "charge_c": 4.80653e-19,
+    "half_life_s": 1206.0,
+    "ion": "229Th3+",
+    "lifetime_s": 1740.0,
+    "mass_amu": 229.03176,
+    "mass_kg": 3.80316e-25,
+    "nu0_hz": 2020407384335000.0,
+    "transition_wavelength_nm": 148.3821
+  },
+  "item": {
+    "defaults": {
+      "spin": 2.5
+    },
+    "formula": "I = 1/2 (optimal) or I >= 3/2 with shelving",
+    "id": "nuclear_spin_data_qubit",
+    "kind": "core",
+    "name": "Nuclear Spin (Data Qubit)",
+    "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+  },
+  "physical_hardware_count": 0
+}

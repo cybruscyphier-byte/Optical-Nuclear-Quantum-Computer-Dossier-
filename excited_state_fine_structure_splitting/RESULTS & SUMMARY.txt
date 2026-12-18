@@ -1,0 +1,13 @@
+Excited-State Fine-Structure Splitting
+======================================
+
+Formula: Delta_FS = E(P_3/2) - E(P_1/2)
+Status: DATA_NOT_SUPPLIED
+
+physical_hardware_measured: 0
+status: DATA_NOT_SUPPLIED
+required_evidence: Independent atomic spectroscopy or sourced atomic-structure calculation
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

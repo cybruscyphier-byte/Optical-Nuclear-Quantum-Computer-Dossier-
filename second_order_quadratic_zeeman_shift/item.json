@@ -1,0 +1,10 @@
+{
+  "id": "quadratic_zeeman",
+  "name": "Second-Order (Quadratic) Zeeman Shift",
+  "formula": "Delta_omega_Z2 = alpha_Z2 * B^2",
+  "kind": "formula",
+  "defaults": {
+    "type": "zeeman_quadratic"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

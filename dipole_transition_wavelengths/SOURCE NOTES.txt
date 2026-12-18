@@ -1,0 +1,8 @@
+Dipole Transition Wavelengths
+
+Formula or requirement:
+UV (>= 313 nm) or Visible (400 - 700 nm)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

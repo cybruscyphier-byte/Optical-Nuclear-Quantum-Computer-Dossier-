@@ -1,0 +1,14 @@
+Hyperfine / Optical Clock Transition
+====================================
+
+Formula: |F, m_F = 0> <-> |F', m_F = 0>
+Status: SUPPLIED_REFERENCE
+
+frequency_hz: 2020407384335000.0
+wavelength_nm: 148.3821
+lifetime_s: 1740.0
+status: SUPPLIED_REFERENCE
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

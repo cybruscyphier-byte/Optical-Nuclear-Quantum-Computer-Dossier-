@@ -1,0 +1,14 @@
+Dipole Transition Wavelengths
+=============================
+
+Formula: UV (>= 313 nm) or Visible (400 - 700 nm)
+Status: CALIBRATION_TARGET
+
+supplied_vuv_wavelength_nm: 148.3821
+cooling_readout_repump_requirement: UV >= 313 nm or visible 400-700 nm
+wavelength_class: Nuclear VUV wavelength; separate cooling/readout chemistry is required
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

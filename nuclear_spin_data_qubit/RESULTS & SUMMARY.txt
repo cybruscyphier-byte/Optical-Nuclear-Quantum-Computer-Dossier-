@@ -1,0 +1,15 @@
+Nuclear Spin (Data Qubit)
+=========================
+
+Formula: I = 1/2 (optimal) or I >= 3/2 with shelving
+Status: MODEL_STRUCTURE
+
+nuclear_spin: 2.5
+manifold: I=5/2 ground + I=3/2 excited
+selected_role: Data qubit
+qualification: I=1/2 or I>=3/2 with shelving is preferred
+status: MODEL_STRUCTURE
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

@@ -1,0 +1,8 @@
+{
+  "id": "ground_hyperfine_splitting",
+  "name": "Ground-State Hyperfine Splitting",
+  "formula": "omega_0 / (2*pi) (typically 1 - 15 GHz)",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

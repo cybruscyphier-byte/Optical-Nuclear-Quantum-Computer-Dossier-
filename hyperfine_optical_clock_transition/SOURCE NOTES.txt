@@ -1,0 +1,8 @@
+Hyperfine / Optical Clock Transition
+
+Formula or requirement:
+|F, m_F = 0> <-> |F', m_F = 0>
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

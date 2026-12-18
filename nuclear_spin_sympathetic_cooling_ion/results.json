@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "I = 0 (zero hyperfine splitting)",
+  "item_id": "nuclear_spin_sympathetic_ion",
+  "item_name": "Nuclear Spin (Sympathetic Cooling Ion)",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "hyperfine_splitting": "Not applicable in a zero-nuclear-spin ion",
+    "manifold": "I=0 sympathetic cooling ion",
+    "nuclear_spin": 0.0,
+    "selected_role": "Sympathetic cooling",
+    "status": "CHECKLIST_VALUE"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CHECKLIST_VALUE"
+}

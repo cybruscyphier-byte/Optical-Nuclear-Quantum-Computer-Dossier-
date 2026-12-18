@@ -1,0 +1,8 @@
+Excited-State Fine-Structure Splitting
+
+Formula or requirement:
+Delta_FS = E(P_3/2) - E(P_1/2)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

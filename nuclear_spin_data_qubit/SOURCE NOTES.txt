@@ -1,0 +1,8 @@
+Nuclear Spin (Data Qubit)
+
+Formula or requirement:
+I = 1/2 (optimal) or I >= 3/2 with shelving
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

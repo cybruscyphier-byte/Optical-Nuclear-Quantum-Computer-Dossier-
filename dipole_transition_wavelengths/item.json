@@ -1,0 +1,10 @@
+{
+  "id": "dipole_transition_wavelengths",
+  "name": "Dipole Transition Wavelengths",
+  "formula": "UV (>= 313 nm) or Visible (400 - 700 nm)",
+  "kind": "core",
+  "defaults": {
+    "wavelength_nm": 148.382182882723
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "I = 1/2 (optimal) or I >= 3/2 with shelving",
+  "item_id": "nuclear_spin_data_qubit",
+  "item_name": "Nuclear Spin (Data Qubit)",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "manifold": "I=5/2 ground + I=3/2 excited",
+    "nuclear_spin": 2.5,
+    "qualification": "I=1/2 or I>=3/2 with shelving is preferred",
+    "selected_role": "Data qubit",
+    "status": "MODEL_STRUCTURE"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "MODEL_STRUCTURE"
+}

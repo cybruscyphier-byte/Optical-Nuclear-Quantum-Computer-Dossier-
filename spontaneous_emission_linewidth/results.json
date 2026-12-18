@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "Gamma / (2*pi) (~ 10 - 25 MHz)",
+  "item_id": "spontaneous_linewidth",
+  "item_name": "Spontaneous Emission Linewidth",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "defaults": {},
+    "explanation": "The formula and its output interface are retained for independent replay.",
+    "formula": "Gamma / (2*pi) (~ 10 - 25 MHz)",
+    "required_input": "Measured apparatus data or an externally sourced dataset if hardware validation is intended.",
+    "status": "SUPPORTED_FORMULA"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPORTED_FORMULA"
+}

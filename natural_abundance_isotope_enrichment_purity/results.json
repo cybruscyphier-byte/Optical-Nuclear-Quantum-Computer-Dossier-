@@ -1,0 +1,23 @@
+{
+  "dataset": null,
+  "formula": "> 99% target isotope",
+  "item_id": "isotope_enrichment",
+  "item_name": "Natural Abundance / Isotope Enrichment Purity",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "physical_hardware_measured": 0,
+    "required_evidence": "Independent atomic spectroscopy or sourced atomic-structure calculation",
+    "status": "DATA_NOT_SUPPLIED"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "DATA_NOT_SUPPLIED"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "hyperfine_clock_transition",
+  "name": "Hyperfine / Optical Clock Transition",
+  "formula": "|F, m_F = 0> <-> |F', m_F = 0>",
+  "kind": "core",
+  "defaults": {
+    "frequency_hz": 2020407384335000.0
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

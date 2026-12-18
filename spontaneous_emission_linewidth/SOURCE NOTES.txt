@@ -1,0 +1,8 @@
+Spontaneous Emission Linewidth
+
+Formula or requirement:
+Gamma / (2*pi) (~ 10 - 25 MHz)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

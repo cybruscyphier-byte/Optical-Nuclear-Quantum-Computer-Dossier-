@@ -1,0 +1,31 @@
+{
+  "dataset": null,
+  "formula": "|F, m_F = 0> <-> |F', m_F = 0>",
+  "item_id": "hyperfine_clock_transition",
+  "item_name": "Hyperfine / Optical Clock Transition",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "frequency_hz": 2020407384335000.0,
+    "lifetime_s": 1740.0,
+    "status": "SUPPLIED_REFERENCE",
+    "wavelength_nm": 148.3821
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPLIED_REFERENCE",
+  "tool_checks": {
+    "grasp": {
+      "binaries": 47,
+      "location": "/root/grasp/bin/hf",
+      "status": "PASS"
+    }
+  }
+}

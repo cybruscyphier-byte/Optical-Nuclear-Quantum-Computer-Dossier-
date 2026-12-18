@@ -1,0 +1,8 @@
+Metastable D-State Lifetime
+
+Formula or requirement:
+tau_D >> tau_readout (e.g., > 1 s)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

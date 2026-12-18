@@ -1,0 +1,14 @@
+Ground-State Hyperfine Splitting
+================================
+
+Formula: omega_0 / (2*pi) (typically 1 - 15 GHz)
+Status: DATA_NOT_SUPPLIED
+
+formula: omega_0/(2*pi)
+target_range_hz: [1000000000.0, 15000000000.0]
+status: DATA_NOT_SUPPLIED
+required_evidence: Measured or sourced ground-state hyperfine splitting
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

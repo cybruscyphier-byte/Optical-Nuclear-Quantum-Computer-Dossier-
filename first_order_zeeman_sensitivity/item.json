@@ -1,0 +1,10 @@
+{
+  "id": "first_order_zeeman",
+  "name": "First-Order Zeeman Sensitivity",
+  "formula": "d(omega_0)/dB = 0 at B ~ 0",
+  "kind": "formula",
+  "defaults": {
+    "type": "zeeman_first"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": null,
+  "formula": "UV (>= 313 nm) or Visible (400 - 700 nm)",
+  "item_id": "dipole_transition_wavelengths",
+  "item_name": "Dipole Transition Wavelengths",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "cooling_readout_repump_requirement": "UV >= 313 nm or visible 400-700 nm",
+    "status": "CALIBRATION_TARGET",
+    "supplied_vuv_wavelength_nm": 148.3821,
+    "wavelength_class": "Nuclear VUV wavelength; separate cooling/readout chemistry is required"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

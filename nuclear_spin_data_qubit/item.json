@@ -1,0 +1,10 @@
+{
+  "id": "nuclear_spin_data_qubit",
+  "name": "Nuclear Spin (Data Qubit)",
+  "formula": "I = 1/2 (optimal) or I >= 3/2 with shelving",
+  "kind": "core",
+  "defaults": {
+    "spin": 2.5
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}
