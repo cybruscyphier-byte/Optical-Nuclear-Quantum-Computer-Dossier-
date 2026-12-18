@@ -1,0 +1,8 @@
+MS Loop Closure Condition
+
+Formula or requirement:
+delta*tau_MS=2*pi*K
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

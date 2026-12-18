@@ -1,0 +1,10 @@
+{
+  "id": "ms_residual_displacement",
+  "name": "MS Residual Displacement Null",
+  "formula": "alpha_m(tau_MS)=0 for all modes",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_residual"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

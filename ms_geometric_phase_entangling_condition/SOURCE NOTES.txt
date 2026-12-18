@@ -1,0 +1,8 @@
+MS Geometric Phase Entangling Condition
+
+Formula or requirement:
+delta=2*sqrt(K)*eta*Omega
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

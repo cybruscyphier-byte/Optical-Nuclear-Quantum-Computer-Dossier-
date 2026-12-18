@@ -1,0 +1,10 @@
+{
+  "id": "ms_hamiltonian",
+  "name": "Molmer-Sorensen Interaction Hamiltonian",
+  "formula": "H_MS = hbar*eta*Omega/2*(sx1+sx2)*(a e^-idt+a^dag e^idt)",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_hamiltonian"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

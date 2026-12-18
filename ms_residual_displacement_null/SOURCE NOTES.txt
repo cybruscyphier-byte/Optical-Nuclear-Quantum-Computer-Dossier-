@@ -1,0 +1,8 @@
+MS Residual Displacement Null
+
+Formula or requirement:
+alpha_m(tau_MS)=0 for all modes
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

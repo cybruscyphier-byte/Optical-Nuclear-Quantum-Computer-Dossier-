@@ -1,0 +1,10 @@
+{
+  "id": "ms_geometric_phase",
+  "name": "MS Geometric Phase Entangling Condition",
+  "formula": "delta=2*sqrt(K)*eta*Omega",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_geometric"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

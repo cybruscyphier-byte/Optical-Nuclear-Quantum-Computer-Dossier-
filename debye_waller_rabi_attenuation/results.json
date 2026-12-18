@@ -1,0 +1,53 @@
+{
+  "dataset": null,
+  "formula": "Omega_n=Omega0 exp(-eta^2/2)L_n^0(eta^2)",
+  "item_id": "debye_waller",
+  "item_name": "Debye-Waller Rabi Attenuation",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "attenuation_n0": 0.9952523291880029,
+    "eta_stretch": 0.09756,
+    "formula": "Omega_n=Omega0*exp(-eta^2/2)*L_n^0(eta^2)",
+    "n": 0,
+    "omega_n0_hz": 3918.9553340271395,
+    "status": "PASS"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS",
+  "tool_checks": {
+    "qiskit": {
+      "aer": {
+        "counts": {
+          "0": 51,
+          "1": 49
+        },
+        "status": "PASS"
+      },
+      "operations": {
+        "barrier": 1,
+        "h": 1,
+        "measure": 1
+      },
+      "qiskit": "1.3.0",
+      "status": "PASS"
+    },
+    "quantumoptics_julia": {
+      "output": "QuantumOptics.jl loaded\nspin basis dimension=2",
+      "status": "PASS"
+    },
+    "qutip": {
+      "qutip": "5.3.1",
+      "sigma_x_population": 1.0,
+      "status": "PASS"
+    }
+  }
+}

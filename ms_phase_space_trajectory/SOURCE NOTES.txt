@@ -1,0 +1,8 @@
+MS Phase-Space Trajectory
+
+Formula or requirement:
+alpha(t)=eta*Omega/(2*delta)*(exp(i*delta*t)-1)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

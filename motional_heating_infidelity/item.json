@@ -1,0 +1,10 @@
+{
+  "id": "heating_infidelity",
+  "name": "Motional Heating Infidelity",
+  "formula": "eps_heat=0.5*n_dot*tau_MS",
+  "kind": "formula",
+  "defaults": {
+    "type": "heating_infidelity"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

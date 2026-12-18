@@ -1,0 +1,10 @@
+{
+  "id": "thermal_infidelity",
+  "name": "Initial Thermal Motion Infidelity",
+  "formula": "eps_thermal=(pi^2/4)*eta^4*nbar*(nbar+1)",
+  "kind": "formula",
+  "defaults": {
+    "type": "thermal_infidelity"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

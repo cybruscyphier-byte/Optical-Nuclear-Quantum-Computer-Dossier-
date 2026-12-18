@@ -1,0 +1,10 @@
+{
+  "id": "ms_gate_time",
+  "name": "MS Native 2-Qubit Gate Time",
+  "formula": "tau_MS=2*pi*K/delta=pi*sqrt(K)/(eta*Omega)",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_gate_time"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

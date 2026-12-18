@@ -1,0 +1,8 @@
+MS Target Coupling Matrix
+
+Formula or requirement:
+Phi_ij(tau_MS)=theta_ij/2
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

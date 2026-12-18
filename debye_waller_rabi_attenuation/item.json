@@ -1,0 +1,10 @@
+{
+  "id": "debye_waller",
+  "name": "Debye-Waller Rabi Attenuation",
+  "formula": "Omega_n=Omega0 exp(-eta^2/2)L_n^0(eta^2)",
+  "kind": "formula",
+  "defaults": {
+    "type": "debye_waller"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "carrier_excitation",
+  "name": "Off-Resonant Carrier Excitation",
+  "formula": "eps_carrier=Omega^2/(2*omega_m^2)",
+  "kind": "formula",
+  "defaults": {
+    "type": "carrier_excitation"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

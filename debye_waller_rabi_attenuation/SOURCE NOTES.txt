@@ -1,0 +1,8 @@
+Debye-Waller Rabi Attenuation
+
+Formula or requirement:
+Omega_n=Omega0 exp(-eta^2/2)L_n^0(eta^2)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

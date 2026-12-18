@@ -1,0 +1,15 @@
+Off-Resonant Carrier Excitation
+===============================
+
+Formula: eps_carrier=Omega^2/(2*omega_m^2)
+Status: SUPPORTED_FORMULA
+
+formula: eps_carrier=Omega^2/(2*omega_m^2)
+defaults: {'type': 'carrier_excitation'}
+status: SUPPORTED_FORMULA
+explanation: The formula and its output interface are retained for independent replay.
+required_input: Measured apparatus data or an externally sourced dataset if hardware validation is intended.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

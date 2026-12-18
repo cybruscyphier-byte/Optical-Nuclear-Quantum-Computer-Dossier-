@@ -1,0 +1,16 @@
+Debye-Waller Rabi Attenuation
+=============================
+
+Formula: Omega_n=Omega0 exp(-eta^2/2)L_n^0(eta^2)
+Status: PASS
+
+eta_stretch: 0.09756
+n: 0
+attenuation_n0: 0.9952523291880029
+omega_n0_hz: 3918.9553340271395
+formula: Omega_n=Omega0*exp(-eta^2/2)*L_n^0(eta^2)
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

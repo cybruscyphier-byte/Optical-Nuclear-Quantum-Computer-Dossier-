@@ -1,0 +1,15 @@
+MS Phase-Space Trajectory
+=========================
+
+Formula: alpha(t)=eta*Omega/(2*delta)*(exp(i*delta*t)-1)
+Status: SUPPORTED_FORMULA
+
+formula: alpha(t)=eta*Omega/(2*delta)*(exp(i*delta*t)-1)
+defaults: {'type': 'ms_alpha'}
+status: SUPPORTED_FORMULA
+explanation: The formula and its output interface are retained for independent replay.
+required_input: Measured apparatus data or an externally sourced dataset if hardware validation is intended.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

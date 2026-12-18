@@ -1,0 +1,27 @@
+{
+  "dataset": null,
+  "formula": "alpha_m(tau_MS)=0 for all modes",
+  "item_id": "ms_residual_displacement",
+  "item_name": "MS Residual Displacement Null",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "defaults": {
+      "type": "ms_residual"
+    },
+    "explanation": "The formula and its output interface are retained for independent replay.",
+    "formula": "alpha_m(tau_MS)=0 for all modes",
+    "required_input": "Measured apparatus data or an externally sourced dataset if hardware validation is intended.",
+    "status": "SUPPORTED_FORMULA"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPORTED_FORMULA"
+}

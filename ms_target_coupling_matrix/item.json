@@ -1,0 +1,10 @@
+{
+  "id": "ms_coupling_matrix",
+  "name": "MS Target Coupling Matrix",
+  "formula": "Phi_ij(tau_MS)=theta_ij/2",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_coupling"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ms_loop_closure",
+  "name": "MS Loop Closure Condition",
+  "formula": "delta*tau_MS=2*pi*K",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_loop"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

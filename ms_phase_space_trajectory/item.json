@@ -1,0 +1,10 @@
+{
+  "id": "ms_phase_trajectory",
+  "name": "MS Phase-Space Trajectory",
+  "formula": "alpha(t)=eta*Omega/(2*delta)*(exp(i*delta*t)-1)",
+  "kind": "formula",
+  "defaults": {
+    "type": "ms_alpha"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

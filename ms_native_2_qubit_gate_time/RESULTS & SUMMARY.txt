@@ -1,0 +1,15 @@
+MS Native 2-Qubit Gate Time
+===========================
+
+Formula: tau_MS=2*pi*K/delta=pi*sqrt(K)/(eta*Omega)
+Status: PASS
+
+eta: 0.09756
+effective_rabi_hz: 100000.0
+tau_ms_s: 5.1250512505125055e-05
+engineering_tau_ms_s: 9.999999999999999e-05
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

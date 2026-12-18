@@ -1,0 +1,15 @@
+MS Target Coupling Matrix
+=========================
+
+Formula: Phi_ij(tau_MS)=theta_ij/2
+Status: SUPPORTED_FORMULA
+
+formula: Phi_ij(tau_MS)=theta_ij/2
+defaults: {'type': 'ms_coupling'}
+status: SUPPORTED_FORMULA
+explanation: The formula and its output interface are retained for independent replay.
+required_input: Measured apparatus data or an externally sourced dataset if hardware validation is intended.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.
