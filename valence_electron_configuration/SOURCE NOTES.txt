@@ -1,0 +1,8 @@
+Valence Electron Configuration
+
+Formula or requirement:
+Singly ionized alkali-earth-like (^2S_1/2 ground manifold)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

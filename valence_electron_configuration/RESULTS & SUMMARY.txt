@@ -1,0 +1,14 @@
+Valence Electron Configuration
+==============================
+
+Formula: Singly ionized alkali-earth-like (^2S_1/2 ground manifold)
+Status: MODEL_STRUCTURE
+
+electron_configuration: ^2S_1/2 ground manifold
+ion_class: Singly ionized alkali-earth-like
+current_model_scope: 229Th3+ valence state is not represented by a fully measured electronic-structure calculation
+status: MODEL_STRUCTURE
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

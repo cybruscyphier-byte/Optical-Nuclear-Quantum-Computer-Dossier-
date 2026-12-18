@@ -1,0 +1,31 @@
+{
+  "dataset": null,
+  "formula": "Singly ionized alkali-earth-like (^2S_1/2 ground manifold)",
+  "item_id": "valence_electron_configuration",
+  "item_name": "Valence Electron Configuration",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "current_model_scope": "229Th3+ valence state is not represented by a fully measured electronic-structure calculation",
+    "electron_configuration": "^2S_1/2 ground manifold",
+    "ion_class": "Singly ionized alkali-earth-like",
+    "status": "MODEL_STRUCTURE"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "MODEL_STRUCTURE",
+  "tool_checks": {
+    "grasp": {
+      "binaries": 47,
+      "location": "/root/grasp/bin/hf",
+      "status": "PASS"
+    }
+  }
+}

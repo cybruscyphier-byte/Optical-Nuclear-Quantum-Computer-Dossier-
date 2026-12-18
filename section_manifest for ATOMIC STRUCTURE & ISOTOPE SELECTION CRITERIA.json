@@ -1,0 +1,78 @@
+{
+  "item_count": 14,
+  "items": [
+    {
+      "formula": "Singly ionized alkali-earth-like (^2S_1/2 ground manifold)",
+      "id": "valence_electron_configuration",
+      "name": "Valence Electron Configuration"
+    },
+    {
+      "formula": "I = 1/2 (optimal) or I >= 3/2 with shelving",
+      "id": "nuclear_spin_data_qubit",
+      "name": "Nuclear Spin (Data Qubit)"
+    },
+    {
+      "formula": "I = 0 (zero hyperfine splitting)",
+      "id": "nuclear_spin_sympathetic_ion",
+      "name": "Nuclear Spin (Sympathetic Cooling Ion)"
+    },
+    {
+      "formula": "|F, m_F = 0> <-> |F', m_F = 0>",
+      "id": "hyperfine_clock_transition",
+      "name": "Hyperfine / Optical Clock Transition"
+    },
+    {
+      "formula": "d(omega_0)/dB = 0 at B ~ 0",
+      "id": "first_order_zeeman",
+      "name": "First-Order Zeeman Sensitivity"
+    },
+    {
+      "formula": "Delta_omega_Z2 = alpha_Z2 * B^2",
+      "id": "quadratic_zeeman",
+      "name": "Second-Order (Quadratic) Zeeman Shift"
+    },
+    {
+      "formula": "omega_0 / (2*pi) (typically 1 - 15 GHz)",
+      "id": "ground_hyperfine_splitting",
+      "name": "Ground-State Hyperfine Splitting"
+    },
+    {
+      "formula": "Delta_FS = E(P_3/2) - E(P_1/2)",
+      "id": "fine_structure_splitting",
+      "name": "Excited-State Fine-Structure Splitting"
+    },
+    {
+      "formula": "UV (>= 313 nm) or Visible (400 - 700 nm)",
+      "id": "dipole_transition_wavelengths",
+      "name": "Dipole Transition Wavelengths"
+    },
+    {
+      "formula": "Beta_D (repump requirement)",
+      "id": "metastable_branching_ratio",
+      "name": "Branching Ratio to Metastable D-States"
+    },
+    {
+      "formula": "tau_D >> tau_readout (e.g., > 1 s)",
+      "id": "metastable_lifetime",
+      "name": "Metastable D-State Lifetime"
+    },
+    {
+      "formula": "Delta_nu_BBR",
+      "id": "bbr_shift",
+      "name": "Differential Polarizability & BBR Shift"
+    },
+    {
+      "formula": "Gamma / (2*pi) (~ 10 - 25 MHz)",
+      "id": "spontaneous_linewidth",
+      "name": "Spontaneous Emission Linewidth"
+    },
+    {
+      "formula": "> 99% target isotope",
+      "id": "isotope_enrichment",
+      "name": "Natural Abundance / Isotope Enrichment Purity"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "1. ATOMIC STRUCTURE & ISOTOPE SELECTION CRITERIA",
+  "status": "PRE-FABRICATION DOSSIER"
+}

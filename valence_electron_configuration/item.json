@@ -1,0 +1,8 @@
+{
+  "id": "valence_electron_configuration",
+  "name": "Valence Electron Configuration",
+  "formula": "Singly ionized alkali-earth-like (^2S_1/2 ground manifold)",
+  "kind": "core",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}
