@@ -1,0 +1,15 @@
+Single-Qubit Unitary Evolution
+==============================
+
+Formula: R(theta,phi)=exp(-i theta/2(cos phi sx+sin phi sy))
+Status: SUPPORTED_FORMULA
+
+formula: R(theta,phi)=exp(-i theta/2(cos phi sx+sin phi sy))
+defaults: {'type': 'single_qubit'}
+status: SUPPORTED_FORMULA
+explanation: The formula and its output interface are retained for independent replay.
+required_input: Measured apparatus data or an externally sourced dataset if hardware validation is intended.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

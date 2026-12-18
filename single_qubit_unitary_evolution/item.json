@@ -1,0 +1,10 @@
+{
+  "id": "single_qubit_unitary",
+  "name": "Single-Qubit Unitary Evolution",
+  "formula": "R(theta,phi)=exp(-i theta/2(cos phi sx+sin phi sy))",
+  "kind": "formula",
+  "defaults": {
+    "type": "single_qubit"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

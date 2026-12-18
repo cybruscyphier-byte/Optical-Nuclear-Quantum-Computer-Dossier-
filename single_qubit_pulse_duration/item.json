@@ -1,0 +1,10 @@
+{
+  "id": "pi_pulse",
+  "name": "Single-Qubit Pulse Duration",
+  "formula": "tau_pi=pi/Omega_1Q",
+  "kind": "formula",
+  "defaults": {
+    "type": "pi_pulse"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

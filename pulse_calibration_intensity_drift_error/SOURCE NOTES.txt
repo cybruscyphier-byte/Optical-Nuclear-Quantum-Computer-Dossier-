@@ -1,0 +1,8 @@
+Pulse Calibration / Intensity Drift Error
+
+Formula or requirement:
+eps=(pi^2/16)*(DeltaOmega/Omega)^2
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

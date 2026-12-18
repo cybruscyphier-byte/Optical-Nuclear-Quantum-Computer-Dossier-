@@ -1,0 +1,15 @@
+Single-Qubit Pulse Duration
+===========================
+
+Formula: tau_pi=pi/Omega_1Q
+Status: PASS
+
+omega_hz: 3937.65
+tau_pi_s: 0.00012697928967785355
+bb1_pi_pulse_s: 4.9999999999999996e-06
+target_bb1_fidelity: 0.9999833
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

@@ -1,0 +1,10 @@
+{
+  "id": "calibration_error",
+  "name": "Pulse Calibration / Intensity Drift Error",
+  "formula": "eps=(pi^2/16)*(DeltaOmega/Omega)^2",
+  "kind": "formula",
+  "defaults": {
+    "type": "calibration_error"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}
