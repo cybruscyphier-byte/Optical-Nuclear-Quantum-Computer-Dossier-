@@ -1,0 +1,41 @@
+{
+  "calibration_status": "Engineering targets and simulations; no live hardware certification",
+  "checks": {
+    "grasp": {
+      "error": "",
+      "output": "",
+      "status": "PASS"
+    },
+    "lammps": {
+      "error": "",
+      "output": "20250722",
+      "status": "PASS"
+    },
+    "numpy_scipy": {
+      "error": "",
+      "output": "numpy 2.5.5 scipy 1.18.1",
+      "status": "PASS"
+    },
+    "qiskit": {
+      "error": "",
+      "output": "1.3.0 {'h': 1}",
+      "status": "PASS"
+    },
+    "qiskit_aer": {
+      "error": "",
+      "output": "{'1': 100}",
+      "status": "PASS"
+    },
+    "quantumoptics_julia": {
+      "error": "",
+      "output": "QuantumOptics.jl loaded\nspin basis dimension=2",
+      "status": "PASS"
+    },
+    "qutip": {
+      "error": "",
+      "output": "5.3.1 Quantum object: dims=[[2], [1]], shape=(2, 1), type='ket', dtype=Dense\nQobj data =\n[[0.]\n [1.]]",
+      "status": "PASS"
+    }
+  },
+  "physical_hardware_counts": 0
+}

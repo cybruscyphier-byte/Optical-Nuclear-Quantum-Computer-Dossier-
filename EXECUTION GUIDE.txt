@@ -1,0 +1,16 @@
+229Th3+ DOSSIER EXECUTION GUIDE
+
+Open PowerShell and run:
+
+python C:\Users\hp\OneDrive\Desktop\OPTICAL NUCLEAR QUANTUM COMPUTER DOSSIER\run_all.py
+
+The full runner executes all 95 standalone item scripts, rebuilds consolidated
+section summaries, checks the scientific software stack and verifies artifact
+completeness.
+
+Run one item:
+cd C:\Users\hp\OneDrive\Desktop\OPTICAL NUCLEAR QUANTUM COMPUTER DOSSIER\<section>\<item>
+python run.py
+
+Run with separate output:
+python run.py --output-dir C:\path\to\output
