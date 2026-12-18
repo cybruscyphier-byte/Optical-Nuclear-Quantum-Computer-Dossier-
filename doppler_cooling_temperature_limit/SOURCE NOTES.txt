@@ -1,0 +1,8 @@
+Doppler Cooling Temperature Limit
+
+Formula or requirement:
+T_D = hbar*Gamma/(2*k_B)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

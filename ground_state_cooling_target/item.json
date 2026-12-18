@@ -1,0 +1,8 @@
+{
+  "id": "ground_cooling",
+  "name": "Ground-State Cooling Target",
+  "formula": "nbar < 0.05",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": null,
+  "formula": "eta_1 = Delta_k*sqrt(hbar/(2*M*omega_m))",
+  "item_id": "lamb_dicke_single",
+  "item_name": "Lamb-Dicke Parameter (Single Ion)",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "delta_k_m_inv": 42344631.240423106,
+    "eta_com": 0.18158023849294752,
+    "eta_stretch": 0.10483539957341971,
+    "lamb_dicke_dimensionless": 0.012089507104090427,
+    "nbar_target": 0.05,
+    "status": "PASS",
+    "target_pass": true
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

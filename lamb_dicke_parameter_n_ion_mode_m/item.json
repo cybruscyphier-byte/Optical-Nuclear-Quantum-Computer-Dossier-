@@ -1,0 +1,10 @@
+{
+  "id": "lamb_dicke_mode",
+  "name": "Lamb-Dicke Parameter (N-Ion Mode m)",
+  "formula": "eta_i,m = b_i,m*eta_1",
+  "kind": "formula",
+  "defaults": {
+    "type": "lamb_dicke_mode"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

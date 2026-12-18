@@ -1,0 +1,10 @@
+{
+  "id": "lamb_dicke_single",
+  "name": "Lamb-Dicke Parameter (Single Ion)",
+  "formula": "eta_1 = Delta_k*sqrt(hbar/(2*M*omega_m))",
+  "kind": "formula",
+  "defaults": {
+    "type": "lamb_dicke"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

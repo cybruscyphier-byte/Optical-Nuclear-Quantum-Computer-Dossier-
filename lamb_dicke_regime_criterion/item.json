@@ -1,0 +1,10 @@
+{
+  "id": "lamb_dicke_regime",
+  "name": "Lamb-Dicke Regime Criterion",
+  "formula": "eta^2*(2*nbar+1) << 1",
+  "kind": "formula",
+  "defaults": {
+    "type": "lamb_dicke_regime"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

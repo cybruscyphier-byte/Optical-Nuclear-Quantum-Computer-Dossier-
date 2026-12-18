@@ -1,0 +1,26 @@
+{
+  "dataset": null,
+  "formula": "T_D = hbar*Gamma/(2*k_B)",
+  "item_id": "doppler_temperature",
+  "item_name": "Doppler Cooling Temperature Limit",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "doppler_nbar": 0.7583333333333332,
+    "doppler_temperature_k": 4.367311194087325e-05,
+    "gamma_hz": 11435397.259066846,
+    "mode_hz": 1200000.0,
+    "status": "ILLUSTRATIVE_CALCULATION",
+    "warning": "Readout Gamma is not necessarily the exact Doppler-cooling linewidth."
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "ILLUSTRATIVE_CALCULATION"
+}

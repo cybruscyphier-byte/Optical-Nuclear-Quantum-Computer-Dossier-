@@ -1,0 +1,8 @@
+Lamb-Dicke Parameter (Single Ion)
+
+Formula or requirement:
+eta_1 = Delta_k*sqrt(hbar/(2*M*omega_m))
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

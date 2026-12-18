@@ -1,0 +1,8 @@
+Sideband Asymmetry Thermometry
+
+Formula or requirement:
+nbar = R/(1-R), R=IRSB/IBSB
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

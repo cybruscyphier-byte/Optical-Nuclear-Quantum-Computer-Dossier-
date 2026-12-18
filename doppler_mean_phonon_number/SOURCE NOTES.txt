@@ -1,0 +1,8 @@
+Doppler Mean Phonon Number
+
+Formula or requirement:
+n_bar_D = k_B*T_D/(hbar*omega_m)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

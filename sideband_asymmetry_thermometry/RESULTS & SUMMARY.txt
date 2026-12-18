@@ -1,0 +1,15 @@
+Sideband Asymmetry Thermometry
+==============================
+
+Formula: nbar = R/(1-R), R=IRSB/IBSB
+Status: ILLUSTRATIVE_TARGET
+
+example_rsb_bsb_ratio: 0.047619
+derived_nbar: 0.049999947500002626
+target_nbar: 0.05
+status: ILLUSTRATIVE_TARGET
+note: No measured RSB/BSB hardware histogram supplied; the example uses the 0.05-phonon target.
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

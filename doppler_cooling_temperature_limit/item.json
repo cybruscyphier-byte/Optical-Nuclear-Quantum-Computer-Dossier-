@@ -1,0 +1,10 @@
+{
+  "id": "doppler_temperature",
+  "name": "Doppler Cooling Temperature Limit",
+  "formula": "T_D = hbar*Gamma/(2*k_B)",
+  "kind": "formula",
+  "defaults": {
+    "type": "doppler_temperature"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

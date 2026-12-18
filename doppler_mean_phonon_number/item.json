@@ -1,0 +1,10 @@
+{
+  "id": "doppler_phonon",
+  "name": "Doppler Mean Phonon Number",
+  "formula": "n_bar_D = k_B*T_D/(hbar*omega_m)",
+  "kind": "formula",
+  "defaults": {
+    "type": "doppler_phonon"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

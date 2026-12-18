@@ -1,0 +1,48 @@
+{
+  "item_count": 8,
+  "items": [
+    {
+      "formula": "T_D = hbar*Gamma/(2*k_B)",
+      "id": "doppler_temperature",
+      "name": "Doppler Cooling Temperature Limit"
+    },
+    {
+      "formula": "n_bar_D = k_B*T_D/(hbar*omega_m)",
+      "id": "doppler_phonon",
+      "name": "Doppler Mean Phonon Number"
+    },
+    {
+      "formula": "eta_1 = Delta_k*sqrt(hbar/(2*M*omega_m))",
+      "id": "lamb_dicke_single",
+      "name": "Lamb-Dicke Parameter (Single Ion)"
+    },
+    {
+      "formula": "eta_i,m = b_i,m*eta_1",
+      "id": "lamb_dicke_mode",
+      "name": "Lamb-Dicke Parameter (N-Ion Mode m)"
+    },
+    {
+      "formula": "eta^2*(2*nbar+1) << 1",
+      "id": "lamb_dicke_regime",
+      "name": "Lamb-Dicke Regime Criterion"
+    },
+    {
+      "formula": "nbar = R/(1-R), R=IRSB/IBSB",
+      "id": "sideband_asymmetry",
+      "name": "Sideband Asymmetry Thermometry"
+    },
+    {
+      "formula": "nbar < 0.05",
+      "id": "ground_cooling",
+      "name": "Ground-State Cooling Target"
+    },
+    {
+      "formula": "mass ratio 0.5-2.0 and participation > 0.1",
+      "id": "sympathetic_cooling",
+      "name": "Sympathetic Cooling Efficiency"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "3. COOLING & MOTIONAL STATE VERIFICATION",
+  "status": "PRE-FABRICATION DOSSIER"
+}

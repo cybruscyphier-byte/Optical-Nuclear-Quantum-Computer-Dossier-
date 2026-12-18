@@ -1,0 +1,10 @@
+{
+  "id": "sideband_asymmetry",
+  "name": "Sideband Asymmetry Thermometry",
+  "formula": "nbar = R/(1-R), R=IRSB/IBSB",
+  "kind": "formula",
+  "defaults": {
+    "type": "sideband_asymmetry"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,8 @@
+Lamb-Dicke Parameter (N-Ion Mode m)
+
+Formula or requirement:
+eta_i,m = b_i,m*eta_1
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

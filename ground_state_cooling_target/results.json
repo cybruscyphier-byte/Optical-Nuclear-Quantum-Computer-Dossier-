@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "nbar < 0.05",
+  "item_id": "ground_cooling",
+  "item_name": "Ground-State Cooling Target",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "defaults": {},
+    "explanation": "The formula and its output interface are retained for independent replay.",
+    "formula": "nbar < 0.05",
+    "required_input": "Measured apparatus data or an externally sourced dataset if hardware validation is intended.",
+    "status": "SUPPORTED_FORMULA"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "SUPPORTED_FORMULA"
+}

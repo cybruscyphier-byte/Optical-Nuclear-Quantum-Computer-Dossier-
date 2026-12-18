@@ -1,0 +1,17 @@
+Lamb-Dicke Regime Criterion
+===========================
+
+Formula: eta^2*(2*nbar+1) << 1
+Status: PASS
+
+delta_k_m_inv: 42344631.240423106
+eta_com: 0.18158023849294752
+eta_stretch: 0.10483539957341971
+nbar_target: 0.05
+lamb_dicke_dimensionless: 0.012089507104090427
+target_pass: True
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

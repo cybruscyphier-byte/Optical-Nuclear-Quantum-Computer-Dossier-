@@ -1,0 +1,25 @@
+{
+  "dataset": null,
+  "formula": "nbar = R/(1-R), R=IRSB/IBSB",
+  "item_id": "sideband_asymmetry",
+  "item_name": "Sideband Asymmetry Thermometry",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "derived_nbar": 0.049999947500002626,
+    "example_rsb_bsb_ratio": 0.047619,
+    "note": "No measured RSB/BSB hardware histogram supplied; the example uses the 0.05-phonon target.",
+    "status": "ILLUSTRATIVE_TARGET",
+    "target_nbar": 0.05
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "ILLUSTRATIVE_TARGET"
+}
