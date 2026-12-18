@@ -1,0 +1,19 @@
+Axial Secular Trap Frequency
+============================
+
+Formula: omega_z = sqrt(2*kappa*e*U_DC/(M*z0^2))
+Status: CALIBRATION_TARGET
+
+q_rf: 0.3771
+a_z: 0.00709
+a_r: -0.00355
+nu_rf_hz: 28500000.0
+v_rf_v: 450.0
+nu_r_hz: 3800000.0
+nu_z_a_hz: 1200000.0
+q_stability_target_pass: True
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

@@ -1,0 +1,8 @@
+Transport Phase Accumulation Tracking
+
+Formula or requirement:
+Delta_phi = integral(Delta_omega(x(t))*dt)
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

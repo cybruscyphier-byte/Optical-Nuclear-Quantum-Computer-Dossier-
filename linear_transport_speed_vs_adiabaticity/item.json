@@ -1,0 +1,10 @@
+{
+  "id": "transport_adiabaticity",
+  "name": "Linear Transport Speed vs. Adiabaticity",
+  "formula": "tau_transport >> 2*pi/omega_z",
+  "kind": "core",
+  "defaults": {
+    "axial_hz": 1200000.0
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

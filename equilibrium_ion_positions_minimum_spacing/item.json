@@ -1,0 +1,12 @@
+{
+  "id": "equilibrium_spacing",
+  "name": "Equilibrium Ion Positions & Minimum Spacing",
+  "formula": "d_min formula with 2.018/N^0.559",
+  "kind": "core",
+  "defaults": {
+    "mass_amu": 229.03176,
+    "charge": 3,
+    "axial_hz": 1200000.0
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

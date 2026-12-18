@@ -1,0 +1,8 @@
+{
+  "id": "electric_field_noise",
+  "name": "Anomalous Electric-Field Noise PSD",
+  "formula": "S_E(omega_m), approximate d^-4 scaling",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

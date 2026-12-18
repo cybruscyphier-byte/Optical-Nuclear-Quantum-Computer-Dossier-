@@ -1,0 +1,8 @@
+{
+  "id": "junction_crossing",
+  "name": "Junction / Corner Crossing Heating & RF Barrier",
+  "formula": "measured heating and pseudopotential barrier",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

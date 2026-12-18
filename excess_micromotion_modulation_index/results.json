@@ -1,0 +1,30 @@
+{
+  "dataset": null,
+  "formula": "beta_mm = (Delta_k*x_mm)/2 < 0.05",
+  "item_id": "micromotion_index",
+  "item_name": "Excess Micromotion Modulation Index",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "beta_mm": 0.00885,
+    "dc_stark_fraction": -1e-21,
+    "delta_x_dc_nm": 1.11,
+    "note": "Micromotion values are engineering calibration targets, not live measured hardware results.",
+    "second_order_doppler_fraction": -3.9e-21,
+    "status": "CALIBRATION_TARGET",
+    "stray_field_v_m": 0.5,
+    "target_pass": true,
+    "v_emm_m_s": 0.0374,
+    "x_emm_nm": 0.209
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

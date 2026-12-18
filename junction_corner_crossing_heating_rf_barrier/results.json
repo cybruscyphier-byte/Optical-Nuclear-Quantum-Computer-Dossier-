@@ -1,0 +1,33 @@
+{
+  "dataset": null,
+  "formula": "measured heating and pseudopotential barrier",
+  "item_id": "junction_crossing",
+  "item_name": "Junction / Corner Crossing Heating & RF Barrier",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "status": "CALIBRATION_TARGET",
+    "transport": {
+      "adiabaticity_parameter": 0.0053,
+      "dac_bits": "16-20",
+      "dac_rate_ms_s": "50-100",
+      "heating_phonons_per_hop": 0.05,
+      "peak_acceleration_m_s2": 2310000.0,
+      "peak_velocity_m_s": 18.75,
+      "shuttle_time_us": 25.0,
+      "swap_fidelity": 0.99995,
+      "voltage_sweep_v": "5-15",
+      "zone_hop_um": 250.0
+    }
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

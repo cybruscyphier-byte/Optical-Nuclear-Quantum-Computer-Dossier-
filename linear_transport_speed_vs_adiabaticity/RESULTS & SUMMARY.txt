@@ -1,0 +1,20 @@
+Linear Transport Speed vs. Adiabaticity
+=======================================
+
+Formula: tau_transport >> 2*pi/omega_z
+Status: PASS
+
+zone_hop_um: 250.0
+tau_s: 2.4999999999999998e-05
+omega_z_rad_s: 7539822.368615503
+adiabaticity: 0.0053
+peak_velocity_m_s: 18.75
+peak_acceleration_m_s2: 2310000.0
+heating_phonons_per_hop: 0.05
+swap_fidelity: 0.99995
+target_pass: True
+status: PASS
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

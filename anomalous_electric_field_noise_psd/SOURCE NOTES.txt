@@ -1,0 +1,8 @@
+Anomalous Electric-Field Noise PSD
+
+Formula or requirement:
+S_E(omega_m), approximate d^-4 scaling
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

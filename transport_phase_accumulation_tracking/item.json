@@ -1,0 +1,10 @@
+{
+  "id": "phase_tracking",
+  "name": "Transport Phase Accumulation Tracking",
+  "formula": "Delta_phi = integral(Delta_omega(x(t))*dt)",
+  "kind": "formula",
+  "defaults": {
+    "type": "phase_integral"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "axial_secular",
+  "name": "Axial Secular Trap Frequency",
+  "formula": "omega_z = sqrt(2*kappa*e*U_DC/(M*z0^2))",
+  "kind": "formula",
+  "defaults": {
+    "type": "axial_secular"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

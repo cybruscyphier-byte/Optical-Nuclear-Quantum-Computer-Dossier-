@@ -1,0 +1,30 @@
+{
+  "dataset": null,
+  "formula": "tau_transport >> 2*pi/omega_z",
+  "item_id": "transport_adiabaticity",
+  "item_name": "Linear Transport Speed vs. Adiabaticity",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "adiabaticity": 0.0053,
+    "heating_phonons_per_hop": 0.05,
+    "omega_z_rad_s": 7539822.368615503,
+    "peak_acceleration_m_s2": 2310000.0,
+    "peak_velocity_m_s": 18.75,
+    "status": "PASS",
+    "swap_fidelity": 0.99995,
+    "target_pass": true,
+    "tau_s": 2.4999999999999998e-05,
+    "zone_hop_um": 250.0
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "PASS"
+}

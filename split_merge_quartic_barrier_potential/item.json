@@ -1,0 +1,10 @@
+{
+  "id": "quartic_barrier",
+  "name": "Split / Merge Quartic Barrier Potential",
+  "formula": "V(x)=alpha*x^2+beta*x^4",
+  "kind": "formula",
+  "defaults": {
+    "type": "quartic_potential"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

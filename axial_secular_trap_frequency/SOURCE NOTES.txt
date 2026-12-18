@@ -1,0 +1,8 @@
+Axial Secular Trap Frequency
+
+Formula or requirement:
+omega_z = sqrt(2*kappa*e*U_DC/(M*z0^2))
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

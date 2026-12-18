@@ -1,0 +1,10 @@
+{
+  "id": "micromotion_index",
+  "name": "Excess Micromotion Modulation Index",
+  "formula": "beta_mm = (Delta_k*x_mm)/2 < 0.05",
+  "kind": "formula",
+  "defaults": {
+    "type": "micromotion_index"
+  },
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

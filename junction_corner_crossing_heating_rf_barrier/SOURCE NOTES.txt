@@ -1,0 +1,8 @@
+Junction / Corner Crossing Heating & RF Barrier
+
+Formula or requirement:
+measured heating and pseudopotential barrier
+
+Source: supplied 229Th3+ parameter and hardware-calibration blocks.
+Interpretation: engineering target or analytical result until independently measured.
+Physical hardware count: 0 pre-fabrication.

@@ -1,0 +1,12 @@
+Transport Phase Accumulation Tracking
+=====================================
+
+Formula: Delta_phi = integral(Delta_omega(x(t))*dt)
+Status: CALIBRATION_TARGET
+
+transport: {'zone_hop_um': 250.0, 'shuttle_time_us': 25.0, 'peak_velocity_m_s': 18.75, 'peak_acceleration_m_s2': 2310000.0, 'adiabaticity_parameter': 0.0053, 'heating_phonons_per_hop': 0.05, 'dac_bits': '16-20', 'dac_rate_ms_s': '50-100', 'voltage_sweep_v': '5-15', 'swap_fidelity': 0.99995}
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.

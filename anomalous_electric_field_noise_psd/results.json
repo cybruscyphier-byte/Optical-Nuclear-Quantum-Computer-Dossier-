@@ -1,0 +1,31 @@
+{
+  "dataset": null,
+  "formula": "S_E(omega_m), approximate d^-4 scaling",
+  "item_id": "electric_field_noise",
+  "item_name": "Anomalous Electric-Field Noise PSD",
+  "packages": {
+    "lammps": true,
+    "numpy": true,
+    "qiskit": true,
+    "qiskit_aer": true,
+    "qiskit_dynamics": true,
+    "qutip": true,
+    "qutip_qip": true,
+    "scipy": true
+  },
+  "result": {
+    "heating_psd": {
+      "cryo_goal_n_dot_eff": 0.1,
+      "cryo_goal_se": 9.07e-16,
+      "cryo_stretch_n_dot_upper": 5.0,
+      "cryo_stretch_se_upper": 4.53e-14,
+      "room_com_n_dot": 336.0,
+      "room_com_se_v2_m2_hz": 1.47e-12,
+      "room_stretch_n_dot_eff": 0.672,
+      "room_stretch_se_v2_m2_hz": 6.09e-15
+    },
+    "status": "CALIBRATION_TARGET"
+  },
+  "schema": "229Th3plus-dossier-item-v2",
+  "status": "CALIBRATION_TARGET"
+}

@@ -1,0 +1,38 @@
+{
+  "item_count": 6,
+  "items": [
+    {
+      "formula": "tau_transport >> 2*pi/omega_z",
+      "id": "transport_adiabaticity",
+      "name": "Linear Transport Speed vs. Adiabaticity"
+    },
+    {
+      "formula": "V(x)=alpha*x^2+beta*x^4",
+      "id": "quartic_barrier",
+      "name": "Split / Merge Quartic Barrier Potential"
+    },
+    {
+      "formula": "Delta_nbar < 0.1 - 1.0 quanta",
+      "id": "transport_excitation",
+      "name": "Transport-Induced Motional Excitation"
+    },
+    {
+      "formula": "measured heating and pseudopotential barrier",
+      "id": "junction_crossing",
+      "name": "Junction / Corner Crossing Heating & RF Barrier"
+    },
+    {
+      "formula": "Delta_phi = integral(Delta_omega(x(t))*dt)",
+      "id": "phase_tracking",
+      "name": "Transport Phase Accumulation Tracking"
+    },
+    {
+      "formula": "tau_recool",
+      "id": "mid_circuit_recooling",
+      "name": "Mid-Circuit Sympathetic Recooling Time"
+    }
+  ],
+  "physical_hardware_measured": 0,
+  "section": "4. QCCD TRANSPORT & SHUTTLING VERIFICATION (QUANTINUUM-STYLE)",
+  "status": "PRE-FABRICATION DOSSIER"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "mid_circuit_recooling",
+  "name": "Mid-Circuit Sympathetic Recooling Time",
+  "formula": "tau_recool",
+  "kind": "measurement",
+  "defaults": {},
+  "source": "Supplied 229Th3+ parameter block and hardware-calibration specification"
+}

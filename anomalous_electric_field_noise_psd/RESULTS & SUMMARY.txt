@@ -1,0 +1,12 @@
+Anomalous Electric-Field Noise PSD
+==================================
+
+Formula: S_E(omega_m), approximate d^-4 scaling
+Status: CALIBRATION_TARGET
+
+heating_psd: {'room_com_n_dot': 336.0, 'room_com_se_v2_m2_hz': 1.47e-12, 'room_stretch_n_dot_eff': 0.672, 'room_stretch_se_v2_m2_hz': 6.09e-15, 'cryo_stretch_n_dot_upper': 5.0, 'cryo_stretch_se_upper': 4.53e-14, 'cryo_goal_n_dot_eff': 0.1, 'cryo_goal_se': 9.07e-16}
+status: CALIBRATION_TARGET
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.
