@@ -1,0 +1,13 @@
+Branching Ratio to Metastable D-States
+======================================
+
+Formula: Beta_D (repump requirement)
+Status: DATA_NOT_SUPPLIED
+
+physical_hardware_measured: 0
+status: DATA_NOT_SUPPLIED
+required_evidence: Independent atomic spectroscopy or sourced atomic-structure calculation
+
+Scientific interpretation:
+Engineering targets are not live hardware measurements.
+Pre-fabrication values require independent trap, laser, or spectroscopy validation.
